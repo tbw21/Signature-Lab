@@ -1,0 +1,344 @@
+/* Guided signing flow. */
+
+/* Inherited flex rules must never override Alpine's hidden transaction stages. */
+#test-view .sign-layout > [x-show][style*="display: none"],
+#test-view .sign-layout > [x-show][style*="display:none"] {
+  display: none !important;
+}
+
+.sign-stage-nav {
+  margin: 0 0 24px;
+}
+
+.sign-stage-nav ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.sign-stage-nav li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 0;
+  min-height: 40px;
+  padding: 7px 10px;
+  border: 1px solid var(--premium-edge, var(--line));
+  border-radius: 999px;
+  color: var(--premium-soft, var(--muted));
+  background: var(--premium-surface, transparent);
+  font-size: .9rem;
+  font-weight: 650;
+}
+
+.sign-stage-nav li > span {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 23px;
+  width: 23px;
+  height: 23px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: .77rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.sign-stage-nav li.complete {
+  color: var(--tbw-ui-accent-ink, var(--premium-soft));
+  background: var(--premium-tint, transparent);
+}
+
+.sign-stage-nav li.current {
+  border-color: var(--orange);
+  color: var(--premium-ink, inherit);
+  background: var(--premium-tint, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--orange) 26%, transparent);
+}
+
+.sign-stage-nav li.current > span {
+  border-color: var(--orange);
+  background: var(--orange);
+  color: var(--tbw-cta-ink, #091722);
+}
+
+.sign-stage-intro {
+  margin: 0 0 20px;
+}
+
+.sign-stage-intro h3 {
+  max-width: 24ch;
+  margin: 0 0 9px;
+  color: var(--premium-ink, inherit);
+  font-size: clamp(1.65rem, 2.7vw, 2.15rem);
+  font-weight: 720;
+  letter-spacing: -.035em;
+  line-height: 1.16;
+}
+
+.sign-stage-intro p {
+  max-width: 62ch;
+  margin: 0;
+  color: var(--premium-soft, var(--muted));
+  font-size: 1.06rem;
+  line-height: 1.55;
+}
+
+.sign-stage-intro h3:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+/* Transfer: the request is the task, not another piece of technical plumbing. */
+/* Override the inherited two-column grid only while this stage is visible.
+   Alpine owns visibility. Never force a hidden layout into the document. */
+#test-view .sign-layout[data-sign-stage="transfer"]:not(.completed-review):not([style*="display: none"]):not([style*="display:none"]) {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center !important;
+  max-width: 430px;
+  margin-inline: auto;
+}
+
+#test-view .sign-layout[data-sign-stage="transfer"] .qr-column {
+  width: min(100%, 360px) !important;
+  align-self: center !important;
+  max-width: 100%;
+}
+
+#test-view .sign-layout[data-sign-stage="transfer"] .qr-frame {
+  width: 100%;
+  max-width: 360px;
+  padding: 18px;
+  border: 1px solid var(--premium-edge, var(--line));
+  box-shadow: 0 14px 38px rgb(0 0 0 / 8%);
+}
+
+#test-view .sign-layout[data-sign-stage="transfer"] .qr-caption {
+  margin-top: 14px;
+  color: var(--premium-soft, var(--muted));
+  font-size: .93rem;
+  line-height: 1.55;
+}
+
+#test-view .sign-layout[data-sign-stage="transfer"] .psbt-actions {
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.transfer-options {
+  margin: 0 0 14px;
+  text-align: left;
+}
+
+.transfer-options > summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--tbw-ui-accent-ink, var(--premium-soft));
+  font-size: .87rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.stage-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  text-align: center;
+}
+
+.stage-footer small {
+  color: var(--premium-soft, var(--muted));
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
+.confirmation-primary {
+  justify-content: center;
+  min-width: min(100%, 270px);
+  min-height: 52px;
+  padding: 14px 22px;
+  font-weight: 720;
+  line-height: 1.35;
+}
+
+.stage-back {
+  margin-top: 10px;
+}
+
+.stage-back .text-button,
+.tbw-response-title .text-button {
+  min-height: 44px;
+}
+
+.tbw-response-title h3 {
+  color: var(--premium-ink, inherit);
+}
+
+/* Present the confirmation after every output, also on wide screens. */
+#test-view .sign-layout[data-sign-stage="compare"]:not(.completed-review) {
+  grid-template-areas: "summary" "decision" !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  max-width: 850px;
+  margin-inline: auto;
+}
+#test-view .sign-layout[data-sign-stage="compare"] > #screen-check {
+  grid-area: decision;
+  min-width: 0;
+  align-self: start;
+}
+@media(min-width: 851px) {
+  #test-view .sign-layout[data-sign-stage="compare"] .transaction-summary {
+    justify-content: flex-start !important;
+  }
+  #test-view #screen-check .signer-confirmation:not([style*="display: none"]):not([style*="display:none"]) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 12px;
+  }
+  #test-view #screen-check .signer-confirmation > :is(p,details) { grid-column: 1 / -1; }
+  #test-view #screen-check .confirmation-secondary { margin: 0; }
+  #test-view #screen-check .confirmation-secondary .button { min-height: 52px; width: 100%; }
+  #test-view #screen-check .confirmation-complete .button { width: auto; }
+}
+
+#screen-check .confirmation-question {
+  margin: 4px 0 16px;
+  color: var(--premium-ink, inherit);
+  font-weight: 600;
+}
+
+.signer-confirmation > .confirmation-primary,
+.confirmation-complete > .confirmation-primary {
+  width: 100%;
+}
+
+.confirmation-secondary {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.confirmation-secondary .button {
+  min-height: 46px;
+}
+
+.review-problem-menu {
+  margin-top: 12px;
+  padding-top: 6px;
+  border-top: 1px solid var(--premium-edge, var(--line));
+}
+
+.review-problem-menu > summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--tbw-ui-accent-ink, var(--premium-soft));
+  font-size: .93rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.review-problem-menu label {
+  margin-top: 8px;
+}
+
+.review-problem-menu .muted {
+  margin: 8px 0 0;
+}
+
+.confirmation-complete > p {
+  margin: 0 0 14px;
+  color: var(--premium-ink, inherit);
+}
+
+.review-stopped .button-group {
+  margin-top: 16px;
+}
+
+/* Summary: recipient, fee and return dominate; raw paths remain in Advanced. */
+.main-scenario {
+  margin-top: 0;
+  font-size: max(14px, .875rem);
+}
+
+#test-view .amount-review .recipient-amount dd {
+  font-size: 1.28rem;
+  line-height: 1.35;
+}
+
+#test-view .result:is([data-result-state="match"], [data-result-state="review"]) .result-limit {
+  padding: 10px 12px !important;
+}
+
+#test-view .result .verification-evidence dt {
+  color: var(--premium-soft, var(--muted));
+}
+
+.intake legend {
+  margin: 0;
+}
+
+/* Mobile: one obvious action, comfortably reachable, without covering content. */
+@media (max-width: 620px) {
+  .sign-stage-nav {
+    margin-bottom: 19px;
+  }
+
+  .sign-stage-nav ol {
+    gap: 5px;
+  }
+
+  .sign-stage-nav li {
+    gap: 5px;
+    min-height: 40px;
+    padding: 6px 5px;
+    font-size: .84rem;
+  }
+
+  .sign-stage-intro h3 {
+    font-size: 1.65rem;
+  }
+
+  .sign-stage-intro p {
+    font-size: 1rem;
+  }
+
+  .stage-footer {
+    position: static;
+    z-index: 12;
+    padding: 12px;
+    border: 1px solid var(--premium-edge, var(--line));
+    border-radius: 14px;
+    background: var(--premium-surface, #fff);
+    box-shadow: 0 9px 28px rgb(0 0 0 / 13%);
+  }
+
+  .stage-footer .confirmation-primary,
+  .confirmation-secondary,
+  .confirmation-secondary .button {
+    width: 100%;
+  }
+
+  .confirmation-primary {
+    min-height: 52px;
+    padding-inline: 14px;
+  }
+
+  #test-view .amount-review .recipient-amount dd {
+    font-size: 1.16rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sign-stage-intro, .qr-column, .signer-confirmation {
+    transition: none !important;
+  }
+}

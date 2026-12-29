@@ -1,0 +1,98 @@
+{
+  "accessibilityReports": 19,
+  "artifactFile": "Signature-Lab-RC43.1.html",
+  "artifactSha256": "dcde72319de53552ad3122ca7d77c2526a1a8782702bd2738404b1682ba7708e",
+  "awarenessHtmlSha256": "0d07571d86a75a3e523ad25fa5593d64e6bdf52699148bd3375a1f710aff1722",
+  "buildGuardChecks": 17,
+  "checks": {
+    "browser": 139,
+    "presentation": 38,
+    "protocols": 19,
+    "stress": 16
+  },
+  "decodedFrameObservations": 50,
+  "deterministicBuildVerifiedTwice": true,
+  "downloadChecks": 4,
+  "inputsSha256": "1476bfd93f81e470d03c7a1e3697048131e1f86ed28f970341171340068f0f46",
+  "instrumentedProtocolCopySha256": "88b1d5e283992e796c68162f40205427505c913f12a786f9e885567a0956c0f1",
+  "limitations": "Unsigned candidate. 12 Krux and Specter metadata reviews remain open. Physical wallets, cameras, native mobile browsers, live staging and independent audit outstanding. The separate historical comparison does not certify the original RC36 campaign.",
+  "physicalHardwareTested": false,
+  "publisherAuthenticated": false,
+  "qrSamples": 20,
+  "qrWidths": [
+    320,
+    390,
+    768,
+    850,
+    851,
+    1024,
+    1366,
+    1440,
+    1920,
+    2364
+  ],
+  "replay": [
+    {
+      "result": "match",
+      "signaturesVerified": 2,
+      "status": "consistent-public-evidence"
+    },
+    {
+      "missing": 0,
+      "recordedChecks": 1,
+      "replayed": 1,
+      "retained": 1,
+      "status": "consistent-session-evidence"
+    }
+  ],
+  "reportedViolations": 0,
+  "routes": 22,
+  "run": "a1b43acdf2cb46449d85662f9ea08574",
+  "softwareComparisons": {
+    "cc": {
+      "complete": true,
+      "requests": 6,
+      "signaturesTested": 0
+    },
+    "krux": {
+      "complete": true,
+      "matched": 6,
+      "review": 6,
+      "verifiedInputs": 8
+    },
+    "seed": {
+      "checks": 9,
+      "complete": true,
+      "roundtrips": 24,
+      "verifiedInputs": 175
+    },
+    "specter": {
+      "complete": true,
+      "matched": 6,
+      "review": 6,
+      "verifiedInputs": 8
+    }
+  },
+  "sourceSha256": "02f2d0cf1e2e15b9d38604109081b6805afc9f6a50ea35d14edd00ee67e476e0",
+  "status": "release-candidate-unqualified",
+  "version": "0.20.17-rc43.1",
+  "warmNavigation": {
+    "maxMs": 70.5,
+    "medianMs": 29.65,
+    "statePreserved": true,
+    "twoFrameMs": [
+      70.5,
+      17.3,
+      34,
+      21,
+      29.9,
+      24.4,
+      29.4,
+      23.5,
+      34.4,
+      24.6,
+      33,
+      35.7
+    ]
+  }
+}

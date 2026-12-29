@@ -1,0 +1,28 @@
+{
+  "binding": {
+    "htmlSha256": "dcde72319de53552ad3122ca7d77c2526a1a8782702bd2738404b1682ba7708e",
+    "inputsSha256": "1476bfd93f81e470d03c7a1e3697048131e1f86ed28f970341171340068f0f46",
+    "introSha256": "0d07571d86a75a3e523ad25fa5593d64e6bdf52699148bd3375a1f710aff1722",
+    "run": "a1b43acdf2cb46449d85662f9ea08574",
+    "sourceSha256": "02f2d0cf1e2e15b9d38604109081b6805afc9f6a50ea35d14edd00ee67e476e0"
+  },
+  "complete": true,
+  "finished": "2026-12-27T17:34:39.544907+00:00",
+  "receipts": {
+    "axe.json": "d140f9d1389be6a5e0013f0564d6a6d874343d87812cef7a44feb2ae941ad589",
+    "browser.json": "c6a92cec744fd3898e17a4d5c21ad4d94d33067e4e582fb30f1a82336e9dd0b9",
+    "build.json": "4c20d11c4447402a06eb52498fa89888b43b3a6b4f1cde9fcbf3051229708f75",
+    "cc.json": "dcf2931f4e9386562a0ee27fa1c2b0d93e2a2607ec47ee9b5ce58d2e23197724",
+    "evidence.json": "4ffe5bf5db2e3876209e6c0824c1c4f91ec39096f308f9b7261f8ba1a2dff613",
+    "freeze.json": "cdafeaa5b77ef6996ca734795942640621bf7a96def0bffa269c2b34c6d47468",
+    "krux.json": "d1dd724ab86eb53dacb0d34efd6d283dfafe1c9dd4c53e405487c74eac127c6d",
+    "presentation.json": "7559aa4a80921274f87845bb663ea4ff06ce16008eafdc9266f47fc3acce30ea",
+    "protocols.json": "26af22870d15df8bb99628da65dd352e6589296c2f8a2f0b5bc0b751268ea135",
+    "rc43.json": "3ff22c95e68fec3e1c185a46cfa30c30ade10c419b9ff942748418638b646181",
+    "release.json": "d80de04e0b3dd608d2dcd56c71b139f9f48e2a0339ae65fa8f9e320544309c7c",
+    "seed.json": "ad39634e8f61875eb37c61f667d25457b551b78e249f7e799657883f240a91da",
+    "session.json": "ef2f71db19ee54684c315adfd01506ee0e76ae1b35ce998e52a4bd9d1b6d5f74",
+    "specter.json": "1ef61db520c5a418bd5b02d5a62803090ee42833bb5ee7ba175b00cc8f746546",
+    "stress.json": "aff5b318e6fa760bc05d9423935cccf18c1e972478aefca73279610f8396be24"
+  }
+}

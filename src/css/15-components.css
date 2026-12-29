@@ -1,0 +1,188 @@
+/* RC39 application components. Ordered after the inherited base, before responsive rules. */
+
+/* Technical values: system-local monospace only, preserving the offline font policy. */
+code, kbd, samp, pre,
+.wallet-fingerprint code,
+.tracker-identity code,
+.output-address,
+.transaction-id code,
+.source-identity,
+.example-txid,
+.history-item code,
+#artifact,
+#unsigned-text,
+#example-raw,
+.technical-variant textarea,
+.row-editor input,
+#locktime,
+#session-count {
+  font-family: var(--app-mono) !important; /* Inherited base intentionally applies the UI font globally. */
+  font-variant-ligatures: none;
+}
+
+/* Field validation */
+.field-error {
+  display: block;
+  margin: .4rem 0 0;
+  color: #a32f35;
+  font-size: .875rem;
+  font-weight: 600;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+html[data-theme="dark"] .field-error {
+  color: #ffb0a8;
+}
+
+input[aria-invalid="true"], textarea[aria-invalid="true"], select[aria-invalid="true"] {
+  border-color: #b13b35;
+}
+
+html[data-theme="dark"] input[aria-invalid="true"],
+html[data-theme="dark"] textarea[aria-invalid="true"],
+html[data-theme="dark"] select[aria-invalid="true"] {
+  border-color: #ff9b92;
+}
+
+.row-editor-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--premium-edge, var(--line));
+}
+
+/* Settings and explicit external-network cues */
+.theme-choice {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+}
+
+.theme-choice button {
+  min-width: 0;
+  min-height: 44px;
+}
+
+.needs-external-marker::after {
+  content: " ↗";
+  font-size: .85em;
+  white-space: nowrap;
+}
+
+/* Response intake */
+.response-jump {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 14px;
+}
+
+/* Result context and recovery */
+.response-source, .matched-reference {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border: 1px solid var(--premium-edge, var(--line));
+  border-radius: 11px;
+  background: var(--premium-surface, transparent);
+  overflow-wrap: anywhere;
+}
+
+.response-source > strong, .response-source > span,
+.matched-reference > strong {
+  display: block;
+}
+
+.response-source > span {
+  margin-top: 4px;
+  font-family: var(--app-mono) !important;
+  font-size: .92rem;
+}
+
+.response-source small, .matched-reference small {
+  display: block;
+  margin-top: 5px;
+  color: var(--premium-soft, var(--muted));
+  font-size: .84rem;
+  line-height: 1.5;
+}
+
+.result .matched-reference p {
+  margin: 4px 0 0;
+  color: var(--premium-ink, inherit);
+  font-size: .96rem;
+  line-height: 1.55;
+}
+
+.result .recovery-hint {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-left: 3px solid var(--orange);
+  border-radius: 0 8px 8px 0;
+  background: var(--premium-tint, transparent);
+  font-size: .94rem;
+}
+
+/* Native history list, filtering, and retained public evidence links */
+.session-history-toolbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.session-history-filters {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+
+.session-history-filters button {
+  min-height: 40px;
+  padding: 6px 9px;
+  font-size: .84rem;
+}
+
+.history-list {
+  padding: 0;
+  list-style: none;
+}
+
+.history-list > li {
+  min-width: 0;
+}
+
+.history-filter-empty {
+  margin-top: 16px;
+}
+
+.confirmation-note {
+  margin: 12px 0;
+}
+
+@media (max-width: 620px) {
+  .session-history-toolbar, .session-history-filters {
+    width: 100%;
+  }
+
+  .session-history-filters {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .session-history-filters button {
+    min-width: 0;
+    min-height: 44px;
+    padding-inline: 5px;
+  }
+
+  .response-source, .matched-reference {
+    padding: 10px 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .response-jump {
+    scroll-behavior: auto;
+  }
+}

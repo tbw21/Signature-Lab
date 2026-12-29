@@ -1,0 +1,7 @@
+# Test tooling only. The built application needs none of these packages.
+playwright==1.66.1
+axe-selenium-python==3.0.0
+
+# Offline interoperability and evidence checks only
+Pillow==13.0.0
+cryptography==50.0.0

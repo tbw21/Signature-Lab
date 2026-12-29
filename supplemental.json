@@ -1,0 +1,133 @@
+{
+  "binding": {
+    "htmlSha256": "dcde72319de53552ad3122ca7d77c2526a1a8782702bd2738404b1682ba7708e",
+    "inputsSha256": "1476bfd93f81e470d03c7a1e3697048131e1f86ed28f970341171340068f0f46",
+    "introSha256": "0d07571d86a75a3e523ad25fa5593d64e6bdf52699148bd3375a1f710aff1722",
+    "run": "a1b43acdf2cb46449d85662f9ea08574",
+    "sourceSha256": "02f2d0cf1e2e15b9d38604109081b6805afc9f6a50ea35d14edd00ee67e476e0"
+  },
+  "labels": {
+    "application": "dcde72319de53552ad3122ca7d77c2526a1a8782702bd2738404b1682ba7708e",
+    "checks": [
+      {
+        "browser": "161.0.8219.4",
+        "engine": "chromium",
+        "externalRequests": 0,
+        "numberRetained": true,
+        "pageErrors": 0,
+        "version": "RC43.1",
+        "width": 320
+      },
+      {
+        "browser": "161.0.8219.4",
+        "engine": "chromium",
+        "externalRequests": 0,
+        "numberRetained": true,
+        "pageErrors": 0,
+        "version": "RC43.1",
+        "width": 390
+      },
+      {
+        "browser": "161.0.8219.4",
+        "engine": "chromium",
+        "externalRequests": 0,
+        "numberRetained": true,
+        "pageErrors": 0,
+        "version": "v0.20.17-rc43.1",
+        "width": 768
+      },
+      {
+        "browser": "161.0.8219.4",
+        "engine": "chromium",
+        "externalRequests": 0,
+        "numberRetained": true,
+        "pageErrors": 0,
+        "version": "v0.20.17-rc43.1",
+        "width": 1440
+      },
+      {
+        "browser": "27.2",
+        "engine": "webkit",
+        "externalRequests": 0,
+        "numberRetained": true,
+        "pageErrors": 0,
+        "version": "RC43.1",
+        "width": 320
+      },
+      {
+        "browser": "27.2",
+        "engine": "webkit",
+        "externalRequests": 0,
+        "numberRetained": true,
+        "pageErrors": 0,
+        "version": "RC43.1",
+        "width": 390
+      },
+      {
+        "browser": "27.2",
+        "engine": "webkit",
+        "externalRequests": 0,
+        "numberRetained": true,
+        "pageErrors": 0,
+        "version": "v0.20.17-rc43.1",
+        "width": 768
+      },
+      {
+        "browser": "27.2",
+        "engine": "webkit",
+        "externalRequests": 0,
+        "numberRetained": true,
+        "pageErrors": 0,
+        "version": "v0.20.17-rc43.1",
+        "width": 1440
+      },
+      {
+        "browser": "162.0.1",
+        "engine": "firefox",
+        "externalRequests": 0,
+        "numberRetained": true,
+        "pageErrors": 0,
+        "version": "RC43.1",
+        "width": 320
+      },
+      {
+        "browser": "162.0.1",
+        "engine": "firefox",
+        "externalRequests": 0,
+        "numberRetained": true,
+        "pageErrors": 0,
+        "version": "RC43.1",
+        "width": 390
+      },
+      {
+        "browser": "162.0.1",
+        "engine": "firefox",
+        "externalRequests": 0,
+        "numberRetained": true,
+        "pageErrors": 0,
+        "version": "v0.20.17-rc43.1",
+        "width": 768
+      },
+      {
+        "browser": "162.0.1",
+        "engine": "firefox",
+        "externalRequests": 0,
+        "numberRetained": true,
+        "pageErrors": 0,
+        "version": "v0.20.17-rc43.1",
+        "width": 1440
+      }
+    ],
+    "hardware": false,
+    "introduction": "0d07571d86a75a3e523ad25fa5593d64e6bdf52699148bd3375a1f710aff1722",
+    "states": [
+      "intro",
+      "wallet",
+      "send",
+      "compare",
+      "result"
+    ]
+  },
+  "scope": "Independent presentation checks on these pages. CSS viewport simulation, no physical camera or hardware. Historical results are separate.",
+  "scriptSha256": "7c6295cce0d3c42dafc5544c65946eecbb97500f89034d67e99557961ef6a307"
+}

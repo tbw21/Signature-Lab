@@ -1,0 +1,5 @@
+{
+  "source": "RC43 source ZIP SHA-256 52d5a70e772b7687178c3dcc655a6816ad14fad243c34a9f5b2968b506e8b038",
+  "target": "0.20.17-rc43.1",
+  "scope": "Unsigned candidate. Remove uppercase build and counter labels. Retain all verification and confirmation steps."
+}

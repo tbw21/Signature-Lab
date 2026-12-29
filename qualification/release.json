@@ -1,0 +1,45 @@
+{
+  "binding": {
+    "htmlSha256": "dcde72319de53552ad3122ca7d77c2526a1a8782702bd2738404b1682ba7708e",
+    "inputsSha256": "1476bfd93f81e470d03c7a1e3697048131e1f86ed28f970341171340068f0f46",
+    "introSha256": "0d07571d86a75a3e523ad25fa5593d64e6bdf52699148bd3375a1f710aff1722",
+    "run": "a1b43acdf2cb46449d85662f9ea08574",
+    "sourceSha256": "02f2d0cf1e2e15b9d38604109081b6805afc9f6a50ea35d14edd00ee67e476e0"
+  },
+  "complete": true,
+  "finished": "2026-12-27T17:27:25.761726+00:00",
+  "name": "release",
+  "result": {
+    "candidateSigned": false,
+    "completed": true,
+    "cspDigestMatched": true,
+    "firmwareCertified": false,
+    "html": {
+      "bytes": 1516139,
+      "publisherAuthenticated": false,
+      "scope": "Consistency with source-package sidecar, not authenticity.",
+      "sha256": "dcde72319de53552ad3122ca7d77c2526a1a8782702bd2738404b1682ba7708e",
+      "verified": true,
+      "version": "0.20.17-rc43.1"
+    },
+    "legacySignatureFixture": {
+      "hostedBytesCompared": true,
+      "keyOwnershipIndependentlyEstablishedByTool": false,
+      "primaryFingerprint": "4A90B73E93B874E5C9AF42831EE7B858B999BC2B",
+      "sha256": "c2c4ae702b966d25a2ecb020dc70190e5f56eb0290fc6295cf55def0bf72612b",
+      "verifiedSignature": true
+    },
+    "pako": {
+      "matchingBytes": true,
+      "publisherIdentityEstablished": false,
+      "sha256": "29cfa0542b9864b6640cfdcc8f15b184db6431b532db2702a3ce97e5f2a7fc1c"
+    },
+    "rejected": [
+      "old signature for new candidate",
+      "different fingerprint",
+      "different hosted bytes",
+      "short fingerprint",
+      "missing signature"
+    ]
+  }
+}

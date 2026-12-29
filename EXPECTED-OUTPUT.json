@@ -1,10 +1,13 @@
 {
   "schema": "tbw-expected-output-v1",
-  "version": "0.20.12-rc36",
-  "filename": "Signature-Lab-v0.20.12-rc36-UNSIGNED.html",
-  "sha256": "c2c4ae702b966d25a2ecb020dc70190e5f56eb0290fc6295cf55def0bf72612b",
-  "bytes": 1381735,
-  "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+  "filename": "Signature-Lab-RC43.1.html",
+  "sha256": "dcde72319de53552ad3122ca7d77c2526a1a8782702bd2738404b1682ba7708e",
+  "bytes": 1516139,
+  "version": "0.20.17-rc43.1",
+  "sourceSha256": "02f2d0cf1e2e15b9d38604109081b6805afc9f6a50ea35d14edd00ee67e476e0",
+  "awarenessHtmlSha256": "0d07571d86a75a3e523ad25fa5593d64e6bdf52699148bd3375a1f710aff1722",
+  "status": "release-candidate-unqualified",
   "publisherAuthenticated": false,
-  "status": "development-ui-preview-unqualified"
+  "releaseSha256": "ffe30cd1754f9f278e5b001c4bc96f7d2d1b653fa91c9484ca1660d1899fd256",
+  "checksumsSha256": "6c69ed800d375f5f583d059ebb75c6adde519473738d5cbed335f425d8932e42"
 }

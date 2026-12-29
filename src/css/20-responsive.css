@@ -1,0 +1,1301 @@
+/* RC39 responsive controls and reading order */
+.narrow,.short-version{
+  display:none!important
+}
+
+html[data-distribution] #tbw-landing{
+  padding-top:10px!important
+}
+
+html[data-distribution] #tbw-landing .scope{
+  order:0;
+  color:var(--premium-soft);
+  font-size:.97rem;
+  line-height:1.45;
+  margin:1px auto 12px;
+  text-wrap:balance
+}
+
+html[data-distribution] #tbw-landing .lab-links{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  column-gap:23px;
+  margin:0 0 8px
+}
+
+html[data-distribution] #tbw-landing .lab-links>*{
+  display:inline-flex!important;
+  align-items:center;
+  min-height:44px;
+  font-size:.95rem!important;
+  text-decoration:underline!important;
+  text-underline-offset:4px;
+  padding:0!important;
+  margin:0!important;
+  color:var(--premium-ink)!important;
+  font-weight:550!important;
+  background:none!important;
+  border:none!important
+}
+
+html[data-distribution] .first-warning{
+  color:var(--premium-ink);
+  padding:10px 15px;
+  border-left:3px solid var(--orange);
+  line-height:1.5;
+  font-size:.98rem;
+  background:var(--premium-tint);
+  border-radius:0 9px 9px 0;
+  margin:0 0 18px
+}
+
+html[data-distribution] #test-view .premium-words-card h3{
+  font-size:clamp(1.15rem,1.48vw,1.4rem)!important;
+  line-height:1.25!important
+}
+
+html[data-distribution] #test-view .note-ux{
+  color:var(--premium-soft);
+  font-size:.95rem;
+  margin:9px 0 0;
+  line-height:1.48
+}
+
+html[data-distribution] #test-view .result-actions button{
+  min-height:48px!important
+}
+
+html[data-distribution] #test-view .result-actions #next-transaction{
+  flex-grow:1.35
+}
+
+html[data-distribution] #test-view [data-kind=review] .result-actions #next-transaction,html[data-distribution] #test-view [data-kind=incomplete] .result-actions #next-transaction{
+  order:5
+}
+
+html[data-distribution] #test-view .result[data-result-state=review] .file-review-action .primary{
+  padding:10px 16px!important;
+  white-space:normal!important
+}
+
+html[data-distribution] #test-view .result[data-result-state=review] .file-review-action{
+  align-items:center!important
+}
+
+html[data-distribution] #test-view .result[data-result-state=review] .file-review-action p{
+  margin:0!important
+}
+
+html[data-distribution] #test-view #artifact{
+  scroll-margin:160px
+}
+
+@media(max-width:850px){
+
+  html[data-distribution] #tbw-landing{
+    margin:0 auto 15px!important;
+    padding:4px 0 10px!important
+  }
+
+  html[data-distribution] #tbw-landing h2{
+    margin:4px 0 12px!important;
+    font-size:clamp(1.9rem,8vw,2.4rem)!important;
+    text-wrap:balance;
+    line-height:1.09!important
+  }
+
+  html[data-distribution] #tbw-landing .tbw-landing-lede{
+    font-size:1rem!important;
+    line-height:1.45!important;
+    margin-bottom:16px!important
+  }
+
+  html[data-distribution] #tbw-landing .premium-journey{
+    gap:0;
+    border:1px solid var(--tbw-elite-line);
+    border-radius:14px;
+    background:var(--premium-surface);
+    margin:0 0 10px
+  }
+
+  html[data-distribution] #tbw-landing .premium-journey-step{
+    align-items:center;
+    padding:9px 14px;
+    border:0;
+    border-radius:0;
+    background:none
+  }
+
+  html[data-distribution] #tbw-landing .premium-journey-step+.premium-journey-step{
+    border-top:1px solid var(--tbw-elite-line)
+  }
+
+  html[data-distribution] #tbw-landing .premium-journey-step p{
+    display:none
+  }
+
+  html[data-distribution] #tbw-landing .premium-journey-step strong{
+    font-size:1rem;
+    margin:0
+  }
+
+  html[data-distribution] #tbw-landing .premium-journey-num{
+    font-size:1rem;
+    width:27px;
+    height:27px;
+    min-width:27px
+  }
+
+  html[data-distribution] #tbw-landing .premium-landing-safety{
+    padding:13px 15px;
+    gap:8px;
+    margin:0 auto 11px
+  }
+
+  html[data-distribution] #tbw-landing .premium-safety-symbol{
+    display:none
+  }
+
+  html[data-distribution] #tbw-landing .premium-landing-safety strong{
+    font-size:.975rem;
+    margin:0 0 4px
+  }
+
+  html[data-distribution] #tbw-landing .premium-landing-safety p,html[data-distribution] #tbw-landing .scope{
+    font-size:.91rem;
+    line-height:1.42
+  }
+
+  html[data-distribution] #tbw-landing .scope{
+    margin-bottom:6px
+  }
+
+  html[data-distribution] #tbw-landing #start-safe-test{
+    min-height:52px!important;
+    min-width:0!important;
+    margin-bottom:0!important
+  }
+
+  html[data-distribution] #test-view .session-tracker{
+    position:static!important
+  }
+
+  html[data-distribution] #test-view .intake{
+    scroll-margin-top:12px
+  }
+
+  html[data-distribution] .workspace{
+    padding-top:13px!important
+  }
+
+}
+
+@media(max-width:375px){
+
+  html[data-distribution] #tbw-landing .premium-journey{
+    display:none!important
+  }
+
+  html[data-distribution] .topbar .header-inner{
+    padding-inline:13px!important
+  }
+
+  html[data-distribution] .topbar .header-actions{
+    display:flex!important;
+    align-items:center!important;
+    flex-wrap:wrap!important;
+    gap:4px!important;
+    justify-content:space-between!important
+  }
+
+  html[data-distribution] .topbar .local-status{
+    font-size:.75rem!important;
+    padding:4px 6px!important
+  }
+
+  html[data-distribution] #test-view #transaction-details>summary:after,html[data-distribution] #test-view #output-review>summary:after{
+    font-size:1.2rem!important;
+    min-width:0!important;
+    width:28px!important;
+    padding:0!important;
+    content:'+'!important
+  }
+
+  html[data-distribution] #test-view #transaction-details[open]>summary:after,html[data-distribution] #test-view #output-review[open]>summary:after{
+    content:'−'!important
+  }
+
+  html[data-distribution] #test-view #transaction-details>summary,html[data-distribution] #test-view #output-review>summary{
+    padding:10px!important;
+    gap:6px!important;
+    font-size:.92rem!important
+  }
+
+}
+
+html[data-distribution] .topbar .header-actions>.local-status{
+  width:max-content!important;
+  max-width:none!important;
+  flex-shrink:0!important;
+  white-space:nowrap!important
+}
+
+html[data-distribution] #tbw-landing .lab-links .text-button{
+  color:inherit!important
+}
+
+@media(max-width:380px){
+
+  html[data-distribution] .topbar .header-inner>.header-actions{
+    display:grid!important;
+    grid-template-columns: minmax(0,1fr) 44px 44px 44px!important;
+    column-gap:5px!important;
+    row-gap:0!important;
+    align-items:center!important
+  }
+
+  html[data-distribution] .topbar .header-actions>.local-status{
+    margin:0!important;
+    grid-column:1!important;
+    grid-row:1!important
+  }
+
+  html[data-distribution] .topbar .header-actions>.help-control{
+    grid-column:2!important;
+    grid-row:1!important
+  }
+
+  html[data-distribution] .topbar .header-actions>.tbw-header-theme{
+    grid-column:3!important;
+    grid-row:1!important
+  }
+
+  html[data-distribution] .topbar .header-actions>#tbw-settings{
+    grid-column:4!important;
+    grid-row:1!important;
+    min-width:0!important;
+    width:44px!important
+  }
+
+  html[data-distribution] .topbar #tbw-settings>summary {
+    width:44px!important;
+    min-width:44px!important;
+    height:44px!important;
+    justify-content:center!important;
+    padding:0!important
+  }
+
+  html[data-distribution] .topbar #tbw-settings>summary .tbw-settings-visible-label{
+    display:none!important
+  }
+
+  html[data-distribution] .topbar .header-inner{
+    padding-block:7px!important;
+    row-gap:4px!important
+  }
+
+  html[data-distribution] #tbw-landing h2{
+    margin-bottom:8px!important
+  }
+
+  html[data-distribution] #tbw-landing .tbw-landing-lede{
+    font-size:.94rem!important;
+    line-height:1.35!important;
+    margin-bottom:12px!important
+  }
+
+}
+
+html[data-distribution][data-theme="light"] #test-view .active-settings{
+  color:var(--premium-soft)!important;
+  background:var(--premium-surface)!important;
+  border-color:var(--tbw-elite-line)!important;
+  border-left-color:var(--orange)!important
+}
+
+html[data-distribution][data-theme="light"] #test-view .active-settings strong,html[data-distribution][data-theme="light"] #test-view .result[data-result-state="review"] .result-icon{
+  color:var(--premium-ink)!important
+}
+
+html[data-distribution][data-theme="light"] #test-view .active-settings .text-button{
+  color:var(--tbw-light-link,#155075)!important;
+  text-decoration:underline;
+  text-underline-offset:3px
+}
+
+html[data-distribution] #test-view .active-settings .text-button{
+  min-height:44px!important
+}
+
+html[data-distribution] #test-view .result[data-result-state="review"] .file-review-action{
+  display:flex!important;
+  flex-wrap:wrap;
+  gap:12px
+}
+
+html[data-distribution] #test-view .result[data-result-state="review"] .file-review-action>p{
+  flex:1 1 270px;
+  line-height:1.55
+}
+
+html[data-distribution] #test-view .result[data-result-state="review"] .file-review-action>.button-group{
+  margin:0!important;
+  flex:0 1 auto
+}
+
+html[data-distribution] #test-view .result[data-result-state="review"] .file-review-action>.button-group button{
+  margin:0!important
+}
+
+@media(max-width:600px){
+  html[data-distribution] #test-view .file-review-action>.button-group,html[data-distribution] #test-view .file-review-action>.button-group button{
+    width:100%!important
+  }
+}
+
+#test-view .observe{
+  margin:14px 0;
+  padding:16px;
+  border:1px solid var(--tbw-elite-line);
+  border-left:4px solid var(--orange);
+  border-radius:12px;
+  background:var(--premium-tint);
+  color:var(--premium-ink);
+  text-align:left;
+  line-height:1.45
+}
+
+#screen-check .demo-label{
+  margin:0 0 6px;
+  font-size:.875rem;
+  font-weight:650;
+  color:var(--premium-soft)
+}
+
+#screen-check p{
+  font-size:.96rem;
+  margin:6px 0 12px
+}
+
+#screen-check .manual-observation{
+  font-size:.91rem;
+  margin:10px 0 0
+}
+
+#screen-check label{
+  font-weight:650;
+  font-size:.96rem
+}
+
+#screen-check select{
+  width:100%;
+  margin:5px 0 0;
+  min-height:46px;
+  font-size:1rem
+}
+
+@media(max-width:480px){
+
+  html[data-distribution]{
+
+     & .roomy,& .long-version{
+      display:none!important
+    }
+
+     & span.narrow,& .short-version{
+      display:inline!important
+    }
+
+     & p.narrow{
+      display:block!important
+    }
+
+     & #workspace.workspace{
+      padding:10px 12px 0!important;
+      width:100%!important;
+      max-width:none!important;
+      margin:0!important
+    }
+
+     & .topbar .header-inner{
+      padding:6px 10px 8px!important;
+      margin:0!important;
+      width:100%!important;
+      display:grid!important;
+      grid-template-columns:minmax(0,1fr) repeat(3,44px)!important;
+      gap:2px!important;
+      align-items:center!important
+    }
+
+     & .topbar .header-inner .brand{
+      grid-column:1!important;
+      grid-row:1!important;
+      gap:6px!important;
+      padding:0!important;
+      min-width:0!important;
+      min-height:44px!important
+    }
+
+     & .topbar .header-inner .brand-mark{
+      width:30px!important;
+      height:30px!important
+    }
+
+     & .topbar .header-inner .brand #lab-title{
+      font-size:clamp(16px,5vw,19px)!important;
+      line-height:1.1!important
+    }
+
+     & .topbar .header-inner .brand-subtitle{
+      font-size:9px!important;
+      letter-spacing:1.3px!important
+    }
+
+     & .topbar .header-inner .tbw-version-chip{
+      grid-column:1!important;
+      grid-row:2!important;
+      background:none!important;
+      border:none!important;
+      padding:0!important;
+      margin:0!important;
+      font-size:.78rem!important;
+      line-height:1.2!important;
+      min-height:0!important
+    }
+
+     & .topbar .header-inner>.header-actions{
+      display:contents!important
+    }
+
+     & .topbar .header-actions>.local-status{
+      grid-column:2/5!important;
+      grid-row:2!important;
+      padding:2px 6px!important;
+      margin:0!important;
+      font-size:.75rem!important;
+      justify-self:end
+    }
+
+     & .topbar .header-actions>.help-control,& .topbar .header-actions>.tbw-header-theme,& .topbar .header-actions>#tbw-settings,& .topbar .header-actions>#tbw-settings>summary{
+      grid-column:auto!important;
+      grid-row:1!important;
+      width:44px!important;
+      min-width:44px!important;
+      height:44px!important;
+      margin:0!important;
+      justify-content:center!important;
+      padding:0!important
+    }
+
+     & .topbar #tbw-settings>summary .tbw-settings-visible-label{
+      display:none!important
+    }
+
+     & #tbw-landing h2{
+      font-size:clamp(1.8rem,8vw,2.1rem)!important;
+      margin:10px 0 12px!important;
+      text-wrap:balance
+    }
+
+     & #tbw-landing .tbw-landing-lede{
+      font-size:.98rem!important;
+      line-height:1.4!important;
+      text-wrap:pretty;
+      margin:0 auto 15px!important
+    }
+
+     & #tbw-landing .premium-landing-safety{
+      padding:12px!important;
+      text-align:left!important
+    }
+
+     & #tbw-landing .scope{
+      margin:0 0 14px!important;
+      font-weight:500
+    }
+
+     & #tbw-landing #start-safe-test{
+      width:100%!important;
+      margin-bottom:6px!important
+    }
+
+     & #test-view .workspace-heading{
+      margin:0 0 10px!important;
+      padding:0!important
+    }
+
+     & #test-view .stepper{
+      display:grid!important;
+      grid-template-columns:repeat(3,minmax(0,1fr))!important;
+      gap:1px!important;
+      padding:0!important;
+      margin:0!important
+    }
+
+     & #test-view .stepper button{
+      display:flex!important;
+      flex-direction:row!important;
+      gap:5px!important;
+      min-height:44px!important;
+      margin:0!important;
+      padding:0!important;
+      align-items:center!important;
+      justify-content:center!important;
+      font-size:.91rem!important
+    }
+
+     & #test-view .stepper .step-number{
+      width:23px!important;
+      height:23px!important;
+      min-width:23px!important;
+      font-size:.83rem!important
+    }
+
+     & #test-view .stepper button span:not(.step-number){
+      font-size:.9rem!important
+    }
+
+     & #test-view .session-tracker{
+      display:grid!important;
+      grid-template-columns:minmax(0,1fr) auto!important;
+      gap:2px 6px!important;
+      padding:8px 10px!important;
+      margin:0 0 14px!important;
+      border-radius:12px!important;
+      box-shadow:none!important;
+      align-items:center!important
+    }
+
+     & #test-view .session-tracker .tracker-identity{
+      display:flex!important;
+      flex-wrap:wrap!important;
+      gap:2px 12px!important;
+      grid-column:1!important;
+      grid-row:1!important
+    }
+
+     & #test-view .session-tracker .tracker-identity span,& #test-view .session-tracker .tracker-identity strong,& #test-view .session-tracker .tracker-identity code{
+      font-size:.88rem!important;
+      line-height:1.3!important
+    }
+
+     & #test-view .tracker-status-group{
+      display:contents!important
+    }
+
+     & #test-view .tracker-status-readonly{
+      grid-column:1!important;
+      grid-row:2!important;
+      display:flex!important;
+      gap:2px 8px!important;
+      flex-wrap:wrap!important;
+      line-height:1.35!important
+    }
+
+     & #test-view .tracker-status-readonly span{
+      font-size:.83rem!important
+    }
+
+     & #test-view .tracker-session-link{
+      grid-row:1/3!important;
+      grid-column:2!important;
+      padding:0 9px!important;
+      font-size:.89rem!important;
+      min-width:0!important;
+      min-height:44px!important
+    }
+
+     & #test-view .work-grid .panel,& .aux-view,& .aux-view .panel{
+      border:0!important;
+      box-shadow:none!important;
+      padding:0!important;
+      margin:0!important;
+      background:transparent!important
+    }
+
+     & #test-view .premium-step-number,& #test-view .premium-step-help,& #test-view #prepare-heading a{
+      display:none!important
+    }
+
+     & #test-view .premium-step-top,& #test-view .premium-step-heading,& #test-view #sign-heading{
+      display:flex!important;
+      align-items:center!important;
+      justify-content:space-between!important;
+      gap:6px!important;
+      flex-wrap:wrap!important;
+      margin:0 0 10px!important;
+      padding:0!important
+    }
+
+     & #test-view .work-grid .panel h2,& .aux-view h2{
+      font-size:1.4rem!important;
+      line-height:1.2!important;
+      letter-spacing:-.04em!important;
+      flex:0 1 auto!important;
+      margin:0!important
+    }
+
+     & #test-view #sign-heading>div,& #test-view .transaction-toolbar{
+      flex:0 1 auto!important;
+      width:auto!important;
+      margin:0!important
+    }
+
+     & #test-view #sign-heading .button{
+      min-height:44px!important;
+      font-size:.9rem!important;
+      padding:8px!important
+    }
+
+     & #test-view .first-warning,& #test-view .premium-sign-intro{
+      font-size:.96rem!important;
+      line-height:1.4!important;
+      margin:0 0 14px!important
+    }
+
+     & #test-view .first-warning{
+      padding:10px 12px!important
+    }
+
+     & #test-view .premium-wallet-grid{
+      gap:16px!important;
+      margin:0!important
+    }
+
+     & #test-view .premium-words-card,& #test-view .premium-wallet-right>section:not(.seed-expanded){
+      background:transparent!important;
+      border:0!important;
+      padding:0!important;
+      box-shadow:none!important
+    }
+
+     & #test-view .premium-words-card h3{
+      display:none!important
+    }
+
+     & #test-view .premium-wallet-select-row{
+      display:flex!important;
+      flex-direction:column!important;
+      gap:6px!important;
+      margin:0 0 10px!important
+    }
+
+     & #test-view .seed-length-control,& #test-view .seed-length-toggle{
+      width:100%!important;
+      max-width:none!important
+    }
+
+     & #test-view .unit-toggle button{
+      min-height:44px!important;
+      padding:5px 8px!important
+    }
+
+     & #test-view .premium-passphrase{
+      font-size:.88rem!important
+    }
+
+     & #test-view .words-button{
+      width:100%!important;
+      min-height:44px!important
+    }
+
+     & #test-view .premium-reset-row{
+      margin:6px 0 0!important;
+      padding:0!important;
+      justify-content:center!important
+    }
+
+     & #test-view .premium-reset-row>span{
+      display:none!important
+    }
+
+     & #test-view .premium-reset-row button{
+      min-height:44px!important;
+      background:transparent!important;
+      border:none!important;
+      font-size:.91rem!important;
+      text-decoration:underline;
+      text-underline-offset:3px
+    }
+
+     & #test-view .premium-wallet-right{
+      gap:12px!important
+    }
+
+     & #test-view .scan-caption{
+      margin:0!important;
+      font-size:1.05rem!important;
+      text-align:center;
+      font-weight:650
+    }
+
+     & #test-view .premium-wallet-continue{
+      margin:12px 0!important
+    }
+
+     & #test-view #wallet-loaded{
+      width:100%!important
+    }
+
+     & #test-view .sign-layout{
+      gap:20px!important;
+      margin-top:8px!important
+    }
+
+     & #test-view .transaction-summary,& #test-view .qr-column,& #test-view .intake{
+      margin:0!important;
+      padding:0!important;
+      gap:10px!important;
+      border:0!important;
+      box-shadow:none!important;
+      background:transparent!important
+    }
+
+     & #test-view .summary-heading,& #test-view .qr-format-control{
+      display:flex!important;
+      align-items:center!important;
+      flex-direction:row!important;
+      justify-content:space-between!important;
+      gap:6px!important;
+      margin:0 0 8px!important
+    }
+
+     & #test-view .summary-heading .unit-toggle,& #test-view #qr-format{
+      width:auto!important;
+      min-width:0!important
+    }
+
+     & #test-view .summary-heading h3,& #test-view #qr-format-label{
+      font-size:1.05rem!important;
+      font-weight:700!important
+    }
+
+     & #test-view .stat-pair{
+      margin:0!important;
+      gap:6px 14px!important
+    }
+
+     & #test-view .amount-review{
+      margin:6px 0 12px!important
+    }
+
+     & #test-view .amount-review>div{
+      display:flex!important;
+      align-items:baseline!important;
+      flex-wrap:wrap!important;
+      justify-content:space-between!important;
+      gap:3px 6px!important;
+      padding:9px 0!important
+    }
+
+     & #test-view .amount-review dt{
+      font-size:.9rem!important
+    }
+
+     & #test-view .amount-review dd{
+      font-size:1rem!important;
+      font-variant-numeric:tabular-nums!important;
+      max-width:100%!important;
+      margin-left:auto!important;
+      line-height:1.4!important
+    }
+
+     & #test-view .amount-review .fee-equivalent{
+      font-size:.87rem!important;
+      margin-top:2px!important
+    }
+
+     & #test-view .transaction-summary details{
+      margin:8px 0 0!important
+    }
+
+     & #test-view .qr-column .qr-frame{
+      width:100%!important;
+      max-width:325px!important;
+      margin:0 auto!important;
+      padding:10px!important;
+      aspect-ratio:1!important;
+      height:auto!important;
+      overflow:visible!important
+    }
+
+     & #test-view .qr-column .qr-frame canvas{
+      display:block!important;
+      width:100%!important;
+      max-width:100%!important;
+      height:auto!important;
+      aspect-ratio:1!important
+    }
+
+     & #test-view .psbt-actions .button{
+      min-height:44px!important
+    }
+
+     & #test-view .tbw-response-title{
+      padding-top:18px!important;
+      margin:16px 0 8px!important
+    }
+
+     & #test-view .intake .import-actions{
+      display:grid!important;
+      grid-template-columns:1fr 1fr!important;
+      gap:9px!important
+    }
+
+     & #test-view .intake .import-actions .primary{
+      grid-column:1/-1!important
+    }
+
+     & #test-view .intake .import-actions>*{
+      min-width:0!important;
+      padding-inline:5px!important
+    }
+
+     & #test-view .intake .evidence-controls{
+      margin-top:12px!important
+    }
+
+     & #test-view .result{
+      padding:12px!important;
+      border-radius:12px!important
+    }
+
+     & #test-view .result .file-review-action{
+      padding:10px!important
+    }
+
+     & #test-view .result .file-review-action button{
+      font-size:.96rem!important
+    }
+
+     & #test-view .result .verification-evidence>div{
+      padding:10px!important
+    }
+
+     & #test-view .active-settings{
+      margin:0 0 12px!important;
+      padding:8px 10px!important
+    }
+
+     & .aux-view .aux-heading.aux-hero{
+      box-shadow:none!important;
+      border:none!important;
+      background:transparent!important;
+      padding:0!important;
+      gap:8px!important
+    }
+
+     & .aux-view .aux-heading .eyebrow{
+      display:none!important
+    }
+
+     & .aux-view .advanced-body,& .aux-view .advanced-panel{
+      padding:0!important
+    }
+
+     & #session-view .history-list summary:after,& #test-view .report-section details>summary:after{
+      content:'+'!important;
+      min-width:23px!important;
+      max-width:23px!important;
+      padding:0!important;
+      justify-content:center!important;
+      font-size:1.12rem!important
+    }
+
+     & #session-view .history-list details[open] summary:after,& #test-view .report-section details[open]>summary:after{
+      content:'−'!important
+    }
+
+  }
+
+}
+
+@media(max-width:480px){
+
+  html[data-distribution]{
+
+     & #test-view .stepper button .step-number{
+      flex:0 0 24px!important;
+      width:24px!important;
+      height:24px!important;
+      display:inline-grid!important;
+      place-items:center!important;
+      padding:0!important;
+      line-height:1!important
+    }
+
+     & #test-view .session-tracker[style*="display: none"],& #test-view .session-tracker[style*="display:none"]{
+      display:none!important
+    }
+
+     & #test-view .session-tracker .tracker-status-readonly{
+      min-height:0!important;
+      padding:0!important;
+      margin:0!important;
+      justify-content:flex-start!important;
+      align-items:center!important;
+      text-align:left!important
+    }
+
+     & #test-view .session-tracker .tracker-status-readonly>span{
+      min-height:0!important;
+      margin:0!important;
+      padding:0!important;
+      line-height:1.45!important
+    }
+
+     & #test-view .session-tracker .tracker-identity{
+      gap:4px 9px!important;
+      justify-content:flex-start!important
+    }
+
+     & #test-view .session-tracker .tracker-identity span{
+      width:auto!important;
+      flex:0 1 auto!important;
+      gap:4px!important;
+      white-space:nowrap!important
+    }
+
+     & #test-view .tracker-session-link{
+      padding:0 6px!important
+    }
+
+     & #test-view #sign-heading h2{
+      font-size:1.34rem!important
+    }
+
+     & #test-view #sign-heading .button{
+      gap:5px!important
+    }
+
+     & #test-view .premium-step-heading h2:focus-visible,& .aux-view .aux-heading h2:focus-visible{
+      outline:2px solid var(--orange)!important;
+      outline-offset:3px!important;
+      border-radius:4px
+    }
+
+     & #test-view .work-grid #verify-title,& #test-view .work-grid #sign-title{
+      line-height:1.28!important
+    }
+
+     & #test-view #transaction-details>summary{
+      text-align:left!important;
+      justify-content:space-between!important
+    }
+
+     & #test-view .transaction-summary .stat-pair{
+      margin:0 0 6px!important;
+      padding:0!important
+    }
+
+     & #test-view .premium-wallet-grid .seed-qr-actions button{
+      min-height:44px!important
+    }
+
+     & #test-view .session-tracker .tracker-identity .session-wallet{
+      font-size:0!important;
+      gap:0!important
+    }
+
+     & #test-view .session-tracker .tracker-identity .session-wallet code{
+      font-size:.92rem!important;
+      letter-spacing:.035em!important
+    }
+
+     & #test-view .premium-words-card .premium-reset-row button{
+      margin:0 auto!important
+    }
+
+     & #workspace .aux-view:is(#session-view,#advanced-view){
+      padding:0!important;
+      margin:0!important;
+      background:transparent!important;
+      box-shadow:none!important;
+      border:none!important
+    }
+
+     & #workspace .aux-view:is(#session-view,#advanced-view) .aux-heading.aux-hero{
+      padding:0!important;
+      margin:6px 0 12px!important;
+      background:transparent!important;
+      box-shadow:none!important;
+      border:none!important;
+      align-items:stretch!important;
+      gap:8px!important
+    }
+
+     & #workspace .aux-view:is(#session-view,#advanced-view) .aux-heading.aux-hero button{
+      min-height:44px!important
+    }
+
+     & #workspace .aux-view:is(#session-view,#advanced-view) .aux-heading.aux-hero h2{
+      font-size:1.45rem!important
+    }
+
+     & #workspace #session-view #routine-title{
+      font-size:1.05rem!important;
+      letter-spacing:-.02em!important
+    }
+
+     & #workspace #help.guide{
+      margin:0!important;
+      padding:6px 0!important;
+      border:0!important
+    }
+
+     & #workspace #help.guide .help-quick-card{
+      padding:12px!important
+    }
+
+     & #workspace #help.guide .help-quick-icon{
+      display:none!important
+    }
+
+     & #workspace #help.guide .help-quick-card{
+      display:block!important
+    }
+
+     & #workspace #help.guide .help-quick-card h3{
+      line-height:1.35!important
+    }
+
+     & #test-view #screen-check{
+      padding:13px!important
+    }
+
+     & #workspace #advanced-view #transaction-settings{
+      padding:10px!important
+    }
+
+  }
+
+}
+
+@media(max-width:480px){
+
+  html[data-distribution] #workspace #test-view .result .verification-evidence>div{
+    display:block!important;
+    padding:10px 0!important
+  }
+
+  html[data-distribution] #workspace #test-view .result .verification-evidence>div>*{
+    display:block!important;
+    width:100%!important;
+    max-width:none!important;
+    text-align:left!important;
+    margin:0!important
+  }
+
+  html[data-distribution] #workspace #test-view .result .verification-evidence dt{
+    font-size:.91rem!important;
+    font-weight:600!important
+  }
+
+  html[data-distribution] #workspace #test-view .result .verification-evidence dd{
+    font-size:1.02rem!important
+  }
+
+  html[data-distribution] #workspace #test-view .result .verification-evidence small{
+    font-size:.9rem!important;
+    padding-top:1px!important
+  }
+
+  html[data-distribution] #workspace #test-view .result .result-header .completion-note{
+    display:none!important
+  }
+
+  html[data-distribution] #workspace #test-view #result-heading .premium-step-help{
+    display:none!important
+  }
+
+  html[data-distribution] #test-view .result .result-message h3{
+    line-height:1.22!important
+  }
+
+  html[data-distribution] #workspace :is(#help-title,#advanced-title,#session-title,#verify-title,#prepare-title,#sign-title):focus-visible{
+    outline:2px solid var(--orange)!important;
+    outline-offset:3px!important
+  }
+
+  html[data-distribution] #workspace #test-view .transaction-summary .amount-review dd{
+    overflow-wrap:anywhere!important
+  }
+
+}
+
+html[data-distribution] #workspace #test-view .tbw-response-title[style*="display: none"],html[data-distribution] #workspace #test-view .qr-column[style*="display: none"],html[data-distribution] #workspace #test-view .intake[style*="display: none"]{
+  display:none!important
+}
+
+html[data-distribution] #test-view:has(#screen-check:not([style*="display: none"])) .session-tracker{
+  position:static!important
+}
+
+html[data-distribution] #test-view .sign-layout:has(#screen-check:not([style*="display: none"])):has(.qr-column[style*="display: none"]){
+  grid-template-columns:1fr!important
+}
+
+html[data-distribution] #test-view #screen-check{
+  scroll-margin:25px 0 0
+}
+
+@media(max-width:480px){
+
+  html[data-distribution] #test-view .transaction-summary .amount-review dt,html[data-distribution] #test-view .verification-evidence dt{
+    color:var(--premium-soft)!important
+  }
+
+  html[data-distribution] #workspace #test-view .result .verification-evidence{
+    gap:0!important;
+    margin:0!important;
+    padding:0!important
+  }
+
+  html[data-distribution] #workspace #test-view .result .verification-evidence dd small{
+    display:block!important;
+    max-width:none!important;
+    width:100%!important;
+    text-align:left!important;
+    margin:0!important
+  }
+
+  html[data-distribution] #workspace #test-view .result .result-header{
+    border-bottom:none!important;
+    margin:0 0 10px!important;
+    padding-bottom:0!important
+  }
+
+  html[data-distribution] #workspace #test-view .report-section #result-tools>summary:after{
+    content:''!important;
+    padding:0!important;
+    min-width:9px!important;
+    max-width:9px!important;
+    width:9px!important;
+    height:9px!important
+  }
+
+  html[data-distribution] #workspace #test-view .transaction-summary #transaction-details>summary{
+    text-align:left!important;
+    justify-content:space-between!important;
+    padding-left:10px!important
+  }
+
+  html[data-distribution] #workspace #test-view .transaction-summary #transaction-details>summary>.narrow{
+    flex:1;
+    text-align:left!important
+  }
+
+}
+
+html[data-distribution] #test-view .premium-words-list[style*="display: none"],html[data-distribution] #test-view .premium-words-list[style*="display:none"]{
+  display:none!important
+}
+
+html[data-distribution] #test-view .premium-words-card .words-button{
+  min-height:44px;
+  width:100%;
+  margin:6px auto
+}
+
+html[data-distribution] #test-view .profile-link{
+  display:block;
+  margin:10px auto 0;
+  min-height:44px;
+  text-decoration:underline;
+  text-underline-offset:3px
+}
+
+#advanced-view #device-notes .device-cases{
+  margin:14px 0;
+  padding-top:12px;
+  border-top:1px solid var(--tbw-elite-line)
+}
+
+#advanced-view #device-notes .device-cases :is(button,select),#screen-check :is(button,select){
+  min-width:0;
+  max-width:100%;
+  min-height:44px;
+  width:100%;
+  margin:6px 0;
+  font-size:1rem
+}
+
+#screen-check p,#test-view #observation-result p{
+  overflow-wrap:anywhere;
+  line-height:1.45
+}
+
+#screen-check .manual-observation{
+  color:var(--premium-soft)
+}
+
+#screen-check:focus-visible{
+  outline:2px solid var(--orange);
+  outline-offset:3px
+}
+
+#test-view .tbw-response-title[style*="display: none"]{
+  display:none!important
+}
+
+#test-view .premium-words-list .seed-grid{
+  margin-top:8px
+}
+
+#test-view #observation-result{
+  margin-bottom:14px
+}
+
+#device-notes .details-body>.text-button{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px
+}
+
+@media(max-width:480px){
+
+  html[data-distribution] #test-view .stepper button{
+    flex-wrap:wrap!important
+  }
+
+  html[data-distribution] .topbar .header-inner .brand{
+    max-width:100%!important
+  }
+
+  html[data-distribution] #test-view .tracker-status-readonly span{
+    overflow-wrap:anywhere!important
+  }
+
+  html[data-distribution] #test-view .transaction-summary summary::after{
+    flex-shrink:0!important
+  }
+
+  html[data-distribution] #test-view .transaction-summary .amount-review dd{
+    max-width:100%!important
+  }
+
+  html[data-distribution] #advanced-view #device-notes .details-body{
+    padding:10px!important
+  }
+
+  html[data-distribution] #test-view #result-tools details>summary::after{
+    content:''!important;
+    padding:0!important;
+    min-width:9px!important;
+    max-width:9px!important;
+    width:9px!important;
+    height:9px!important
+  }
+
+}
+
+html[data-distribution] #device-notes .test-fields + p{
+  margin-top:12px
+}
+
+html[data-distribution] :is(#device-notes,#screen-check) :is(input,select,button):focus-visible{
+  outline:2px solid var(--premium-ink);
+  outline-offset:2px
+}

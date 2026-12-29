@@ -12,8 +12,10 @@ The HTML is signed by The Bitcoin Way release key:
 
 ```
 The Bitcoin Way <info@thebitcoinway.com>
-4A90 B73E 93B8 74E5 C9AF  4283 1EE7 B858 B999 BC2B
+AC41 5ABF 6930 F450 55B6  AF8C 765C 1C61 DBD6 52AC
 ```
+
+**The signing key changed in December 2026.** Releases up to v0.20.12-rc36 were signed with the previous key, `4A90 B73E 93B8 74E5 C9AF  4283 1EE7 B858 B999 BC2B`. That key was lost, not reported compromised, and is retired. Those releases still verify with the key file attached to them. Do not trust anything newer that is signed with it.
 
 Download `tbw-release-key.asc`, the HTML and its `.sig` from the release, then:
 
@@ -27,8 +29,8 @@ Confirm the fingerprint from a source other than this repository before trusting
 ## How a test works
 
 1. Open the HTML in your browser. The built-in reference self-check must pass before the test wallet appears.
-2. Load the displayed disposable words on your signer with no extra passphrase. Compare the fingerprint, then choose **Wallet confirmed**.
-3. Review all destinations, amounts and fees on the signer itself, then sign.
+2. Load the displayed disposable words on your signer with no extra passphrase. Compare the fingerprint, then choose **Fingerprint matches, continue**.
+3. Review all destinations, amounts and fees on the signer itself. Choose **Yes, everything matches** only if they do, then sign.
 4. Scan, import or paste the signed response. All three paths use the same verifier.
 5. Repeat with new randomized transactions using the same seed. 20 is a suggested routine, not a safety threshold.
 
@@ -44,8 +46,8 @@ Taproot/Schnorr, multisig, non-BIP84 scripts, BIP39 passphrases, randomized nonc
 
 ## Saving evidence
 
-- **Save result**: the current result with its original returned data and public test details.
-- **Save session evidence**: earlier responses retained in the open tab. Enable **Session > Session evidence & diagnostics > Keep result evidence in this tab** before importing the first response; earlier responses cannot be recovered. Retention is limited to 16 MiB of serialized evidence and 256 responses, with no eviction.
+- **Save test details**: the current result with its original returned data and public test details.
+- **Save session evidence**: earlier responses retained in the open tab. Enable **Keep result evidence in this tab** under **Session evidence & diagnostics** before importing the first response; earlier responses cannot be recovered. Retention is limited to 16 MiB of serialized evidence and 256 responses, with no eviction.
 - **Save session record**: summaries and history, not every original response.
 
 Exports never deliberately include the locally held seed or private keys, but returned data can contain hidden information. Review before sharing. Nothing is saved or uploaded automatically.
@@ -62,32 +64,24 @@ It checks transaction binding, signatures, consistency with saved public referen
 
 ## Build from source
 
-Python 3.10+; all runtime inputs are bundled and no network access is needed. The output path must not already exist.
+Python 3.10+; all runtime inputs are bundled and no network access is needed. The output is written to `dist/`.
 
 ```sh
-python3 build.py /absolute/path/rebuild.html
-python3 tools/verify_output.py /absolute/path/rebuild.html
+python3 build.py
+python3 tools/verify_output.py dist/Signature-Lab-RC43.1.html
 ```
 
 `verify_output.py` confirms the rebuild matches the release HTML recorded in `EXPECTED-OUTPUT.json`.
 
 ## Qualification
 
-Use a dedicated environment without real wallet secrets. Install the exact versions in [qualification-requirements.txt](https://github.com/tbw21/Signature-Lab/blob/main/qualification-requirements.txt); the suite also needs Node, system Chromium, OpenSSL and libzbar.
-
-```sh
-python3 -m pip install -r qualification-requirements.txt
-python3 qualify.py HTML SOURCE_ARCHIVE RESULTS --stage environment
-python3 qualify.py HTML SOURCE_ARCHIVE FRESH_RESULTS --stage all
-```
-
-A missing or mismatched prerequisite reports an unavailable environment, not a test failure. Results must be written outside the source tree.
+Test records and the steps to reproduce them are in [QUALIFICATION.md](https://github.com/tbw21/Signature-Lab/blob/main/QUALIFICATION.md). Use a dedicated environment without real wallet secrets.
 
 ## Limitations
 
-A match confirms a supported reference result for one transaction. It cannot rule out every way of hiding information. A malicious signer can behave honestly during a test and leak later, or trigger only for particular amounts, wallets or transactions. Choosing between several accepted reference methods could itself carry information. This tool does not audit firmware, seed generation, supply chains or the browser running it. See [what would justify trusting this project](https://github.com/tbw21/Signature-Lab/blob/main/docs/TRUST-REQUIREMENTS.md).
+A match confirms a supported reference result for one transaction. It cannot rule out every way of hiding information. A malicious signer can behave honestly during a test and leak later, or trigger only for particular amounts, wallets or transactions. Choosing between several accepted reference methods could itself carry information. This tool does not audit firmware, seed generation, supply chains or the browser running it.
 
-Physical device and native browser acceptance, vendor dependency provenance and independent organizational review remain open. Testers can use the [hardware acceptance checklist](https://github.com/tbw21/Signature-Lab/blob/main/docs/HARDWARE-ACCEPTANCE.md) and the [evidence retention addendum](https://github.com/tbw21/Signature-Lab/blob/main/docs/EVIDENCE-HARDWARE-ACCEPTANCE.md).
+Physical device and native browser acceptance, vendor dependency provenance and independent organizational review remain open.
 
 ## Credits
 

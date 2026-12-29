@@ -1,0 +1,4 @@
+/* Locally available technical type; no webfont or network dependency. */
+:root {
+  --app-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}

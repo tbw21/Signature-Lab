@@ -303,6 +303,8 @@ def replay_bundle(bundle):
         for key in ['test','createdAt','result','completed']:
             require(r[key]==row[key],'Response summary binding mismatch: '+key)
         require((r.get('metadata') or {}).get('status')==row.get('metadataStatus'),'Metadata summary binding mismatch')
+        for key in ('screenReview','submissionMethod'):
+            require(row.get(key)==r.get(key),'Journal and evidence disagree on '+key)
         ev=r.get('evidence') or {}
         require(ev.get('artifactSha256')==row.get('artifactSha256') and ev.get('transactionId')==row.get('transactionId'),'Response hash/txid differs from history')
         if r['completed']:details.append({'index':index,'status':'replayed','finding':replay(e)})
@@ -322,6 +324,18 @@ def replay(evidence):
     report=evidence['report'];require(report['result'] in ['match','mismatch'],'Only completed results are replayable automatically')
     require(report.get('completed') is True and evidence['analysis'].get('ok') is True,'Incomplete result is not a completed replay')
     p=evidence['publicTest'];references=p.get('references')
+    screen=report.get('screenReview')
+    if screen is not None:
+        require(screen.get('schema')=='tbw-screen-review-v1' and screen.get('inspectedFirmware') is False and
+                screen.get('attested') is False and screen.get('source')=='operator','Unsupported screen observation claim')
+        require(screen.get('requestSha256')==sha(fromhex(p['psbtHex'])).hex() and screen['psbtVersion']==p['psbtVersion'],
+                'Observation belongs to a different request')
+        require(all(screen[k]==report[k] for k in ('device','firmware','test')),'Screen review labels differ')
+        require(screen.get('observation') in ('confirmed','unchecked','skipped') and
+                (not screen.get('profile') or screen.get('observation')=='confirmed'),'Missing screen confirmation')
+        require(report['submissionMethod']==evidence['submission']['method'],'Submission method differs')
+        require(report['deviceOrigin']=='not-attested' and report['firmwareInspected'] is False,
+                'Unsupported device claim')
     require(isinstance(references,list) and 1<=len(references)<=3,'Reference count outside replay scope')
     method_ids=[]
     for reference in references:

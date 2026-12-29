@@ -1,0 +1,66 @@
+{
+  "cc/constants.py": {
+    "sha256": "2020f93dd3f6636539794264ca6a14e9abaa814d1c73d59b1a40420207a6904f",
+    "url": "https://raw.githubusercontent.com/Coldcard/ckcc-protocol/650c54b5215a7cfe077cd02bb83c884aa984d32c/ckcc/constants.py"
+  },
+  "cc/mk-bbqr.py": {
+    "sha256": "1b18427539a7d4e79574d30a30f92c7f18e3f94982a04f608c6483cfbe462b42",
+    "url": "https://raw.githubusercontent.com/Coldcard/firmware/3e32e32a49c551b35e7bb3cecbf910241f553537/shared/bbqr.py"
+  },
+  "cc/mk-opcodes.py": {
+    "sha256": "963ccce6251e65e78b1b6e1e9d708912156cb8285d2667379c7500e276c2a1a7",
+    "url": "https://raw.githubusercontent.com/Coldcard/firmware/3e32e32a49c551b35e7bb3cecbf910241f553537/shared/opcodes.py"
+  },
+  "cc/mk-psbt.py": {
+    "sha256": "72b35f87e47145df86137d473a2645a02b1c5f69d187ade732aa241d93b107cd",
+    "url": "https://raw.githubusercontent.com/Coldcard/firmware/3e32e32a49c551b35e7bb3cecbf910241f553537/shared/psbt.py"
+  },
+  "cc/mk-serializations.py": {
+    "sha256": "51bce3c5b2fdd95eae38b73c0f2ad8740484dbd673548c91bee7bab729d4cb46",
+    "url": "https://raw.githubusercontent.com/Coldcard/firmware/3e32e32a49c551b35e7bb3cecbf910241f553537/shared/serializations.py"
+  },
+  "cc/q-bbqr.py": {
+    "sha256": "1b18427539a7d4e79574d30a30f92c7f18e3f94982a04f608c6483cfbe462b42",
+    "url": "https://raw.githubusercontent.com/Coldcard/firmware/4e5ba883e0bf8756036f8a84fdbc4b067aa7ad05/shared/bbqr.py"
+  },
+  "cc/q-opcodes.py": {
+    "sha256": "963ccce6251e65e78b1b6e1e9d708912156cb8285d2667379c7500e276c2a1a7",
+    "url": "https://raw.githubusercontent.com/Coldcard/firmware/4e5ba883e0bf8756036f8a84fdbc4b067aa7ad05/shared/opcodes.py"
+  },
+  "cc/q-psbt.py": {
+    "sha256": "72b35f87e47145df86137d473a2645a02b1c5f69d187ade732aa241d93b107cd",
+    "url": "https://raw.githubusercontent.com/Coldcard/firmware/4e5ba883e0bf8756036f8a84fdbc4b067aa7ad05/shared/psbt.py"
+  },
+  "cc/q-serializations.py": {
+    "sha256": "51bce3c5b2fdd95eae38b73c0f2ad8740484dbd673548c91bee7bab729d4cb46",
+    "url": "https://raw.githubusercontent.com/Coldcard/firmware/4e5ba883e0bf8756036f8a84fdbc4b067aa7ad05/shared/serializations.py"
+  },
+  "krux/embit.tar.gz": {
+    "sha256": "f7c5d34fdb94bb304d72ae71112980fa33ba4b1a58f4e09705046e81e82ffaef",
+    "url": "https://codeload.github.com/diybitcoinhardware/embit/tar.gz/28cc84f0b882bc8ab8b4aabf10725ce1588a6451"
+  },
+  "krux/krux.tar.gz": {
+    "sha256": "f4f684778dc680a4e60ebe167886cf2f5cba170ac82fa38a5514020cfa8810f8",
+    "url": "https://codeload.github.com/selfcustody/krux/tar.gz/refs/tags/v26.11.0"
+  },
+  "seed/embit.tgz": {
+    "sha256": "8bf4b10073c67400370ce523fb16f035fe759f6fdd987c579bdcc268d75ed770",
+    "url": "https://files.pythonhosted.org/packages/83/88/b054b00ade6d2a41749e15976cdcec4b7ec4656ac1cb917ce3de395528d1/embit-0.8.0.tar.gz"
+  },
+  "seed/tag.tgz": {
+    "sha256": "40a64bac6aa3a2e9f0837d7b353a4bfe2a8d6ef700aea1452f69f2b54c3f6187",
+    "url": "https://codeload.github.com/SeedSigner/seedsigner/tar.gz/refs/tags/0.8.8"
+  },
+  "seed/urtypes.tgz": {
+    "sha256": "bab06f952d9c93c8756068e2252751840b3c7ba102cdb273c4325c57e991bd2e",
+    "url": "https://codeload.github.com/selfcustody/urtypes/tar.gz/7fb280eab3b3563dfc57d2733b0bf5cbc0a96a6a"
+  },
+  "specter/embit.tar.gz": {
+    "sha256": "29e900d49f98a482035ca4cbe615f75cff50b30029348e41a4ea5a4f7dcbef28",
+    "url": "https://codeload.github.com/diybitcoinhardware/embit/tar.gz/eb6104fd85d3becabba628756cd5e1b75619f3a1"
+  },
+  "specter/specter.tar.gz": {
+    "sha256": "89d7c61ef422c251fa4ae4a226faec16a0e9bd156fff4a3989a537f1e617a904",
+    "url": "https://codeload.github.com/cryptoadvance/specter-diy/tar.gz/refs/tags/v1.10.5"
+  }
+}

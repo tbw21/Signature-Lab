@@ -1,0 +1,33 @@
+{
+  "binding": {
+    "htmlSha256": "dcde72319de53552ad3122ca7d77c2526a1a8782702bd2738404b1682ba7708e",
+    "inputsSha256": "1476bfd93f81e470d03c7a1e3697048131e1f86ed28f970341171340068f0f46",
+    "introSha256": "0d07571d86a75a3e523ad25fa5593d64e6bdf52699148bd3375a1f710aff1722",
+    "run": "a1b43acdf2cb46449d85662f9ea08574",
+    "sourceSha256": "02f2d0cf1e2e15b9d38604109081b6805afc9f6a50ea35d14edd00ee67e476e0"
+  },
+  "complete": true,
+  "finished": "2026-12-27T17:31:30.927924+00:00",
+  "name": "axe",
+  "result": {
+    "axe-advanced-editor-invalid.json": [],
+    "axe-example-dialog.json": [],
+    "axe-landing.json": [],
+    "axe-mobile-return.json": [],
+    "axe-presentation-awareness-1440.json": [],
+    "axe-presentation-awareness-390.json": [],
+    "axe-presentation-real-recorded-example.json": [],
+    "axe-presentation-ultrawide-results.json": [],
+    "axe-response-replacement.json": [],
+    "axe-result.json": [],
+    "axe-session-history.json": [],
+    "axe-settings-theme.json": [],
+    "axe-sign-compare.json": [],
+    "axe-sign-return.json": [],
+    "axe-sign-transfer-dark.json": [],
+    "axe-sign-transfer.json": [],
+    "axe-stopped-comparison.json": [],
+    "axe-stress-advanced-20x20.json": [],
+    "axe-wallet.json": []
+  }
+}

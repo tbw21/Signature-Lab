@@ -1,43 +1,40 @@
-# Signature Lab v0.20.12-rc36 — DEVELOPMENT / NO-GO
+# Signature Lab RC43.1
 
-**Current status:** unsigned development build. The complete 139-job frozen-candidate campaign, native browser-origin checks, optical/hardware signing and publisher verification have **not** been completed. Never use an actual wallet seed, real bitcoin or production signing device for unapproved experiments. A successful match does not certify firmware.
+**Unsigned candidate · 0.20.17-rc43.1 · 27 December 2026**
 
-**Authoritative current state:** `release.json`, `source-lock.json` and `EXPECTED-OUTPUT.json`. The existing Bitcoin/signature/QR/camera/session runtime is unchanged from the independently reviewed RC30 cleanup except for the approved focus-reference change documented in its historical provenance. RC32 corrected two mobile control heights; RC33 corrected stale signing-layout visibility on invalid transactions; RC34 aligned 12/24-word and QR-format control sizing. These scoped presentation changes are independently pinned in `fixtures/rc32-historical/`, `fixtures/rc33-historical/` and `fixtures/rc36-historical/`. Rebuild with `python build.py NEW_OUTPUT.html` and verify with `python tools/verify_output.py NEW_OUTPUT.html`. A passing rebuild is consistency evidence, not publisher authentication.
+Open `dist/index.html` for the introduction, or `dist/Signature-Lab-RC43.1.html` for the self-contained app. The recorded example runs without a signer. The GitHub link goes to the project repository. There is no signed RC43.1 release.
 
-**Current testing:** RC36 is the approved CSS-optimized presentation with a unique version and SHA-256 identity. The 29 application runtime modules, template, and vendor code remain unchanged. The full qualification suite is included only in the Full Source and Tests archive; focused static checks pass, but an uninterrupted 139-job RC36 acceptance receipt has not been obtained. Prior RC35 acceptance is historical and does not qualify these RC36 bytes. Publisher signing, physical optical/hardware validation and unavailable normal-origin browsers are separate requirements.
+Use only the generated disposable test wallet. Never enter real recovery words, overwrite a working wallet or fund a test address. Use a dedicated test device or confirm that your signer supports a temporary wallet. Stop if anything is unclear. Compare every output, amount, fee and warning on the device before confirming. The screen check is self-reported. A matching signature cannot certify firmware, the physical device or future transactions.
 
-## Historical source history, not current qualification
+## What changed
 
-The following archived notes document earlier development revisions. Their release names and test claims do **not** describe the current RC34 application or RC38 development-overlay acceptance.
+The app and landing page now display the version without the old uppercase build label. Numbered run markers use RUN. The example labels read Example data, Sample transaction and Review. Ordinary instructions, wallet safety language and publication warnings remain.
 
-### RC30 retired-navigation cleanup (historical)
+All 34 source paths remain. Twenty-two of the 24 JavaScript files and all six stylesheets match RC43 byte for byte. The only JavaScript edits are the version and two instances of an internal failure identifier, now REFERENCE_SELF_CHECK. External tools interpreting that specific error code should use the new name. All signature, transaction, warning and confirmation rules remain. See [preservation.json](preservation.json) for the comparison.
 
-The hidden old three-tab Test/Advanced/Session navigation and its CSS were removed. Current Settings drawer, visible Back to test controls and existing application coordinator remain authoritative. One focus fallback in `src/20-application.js` now targets the visible Settings summary. See `docs/RC30-RETIREMENT-ARCHITECTURE.md` and `RC30-QUALIFICATION-STATUS.md`.
+## Rebuild or repackage
 
-**Historical records below are archival references, not current release claims.**
+From the extracted source directory, use Python 3.10+ without optimization and a UTF-8 environment. The build and packaging tools use only the standard library. Run the initial manifest check before any edits. On macOS use `shasum -a 256 -c` in place of `sha256sum -c`.
 
----
+```sh
+sha256sum -c SHA256SUMS.txt
+python3 -B build.py
+python3 -B tools/verify_output.py dist/Signature-Lab-RC43.1.html
+(cd dist && sha256sum -c SHA256SUMS.txt)
+python3 -B check_package.py
+python3 -B package.py ../rc43.1-replay
+```
 
-# Signature Lab v0.20.12-rc28 — BLOCKED development preflight
+The builder verifies the source digest and both HTML digests. A complete matching dist directory stays untouched. For a clean rebuild, use a fresh working copy that excludes dist entirely. An empty, linked, partial or conflicting directory is refused. Preserve the original copy. Packaging reads the completed run and checks the exact input inventory, receipts, output hashes and release lock. The compatibility entry point `tools/package_deployment.py` goes through the same checks. Both ZIPs use sorted names and fixed timestamps. Use the same Python and zlib versions for byte-for-byte ZIP reproduction. Existing different archives are protected from replacement. A new run creates different receipts and requires its own release review. Never copy results between runs.
 
-**Authoritative release state:** see `release.json`, `EXPECTED-OUTPUT.json`, `source-lock.json` and `QUALIFICATION-STATUS.md`. These RC28 files are a **development UI preview**, unsigned and not approved for public release, hardware acceptance or deployment. Original RC28 application and vendor modules are unchanged in the RC29 static-test migration. Do not treat isolated preflight passes as a qualified 139-job run.
+The source manifest covers every other file in the source ZIP. The distribution manifest covers both HTML files and release.json. Source and receipt hashes establish consistency. Authenticate a release separately using a trusted signing key.
 
-**Current migration:** the test-only RC29 development work ports retired navigation, historic version-string and obsolete copy/layout assertions without relaxing the underlying offline/privacy, fingerprint, no-passphrase, recovery-word, signing-verification, evidence and terminal-failure safeguards. Historic unmodified tests are under `fixtures/legacy-contracts-rc28/`; their SHA-256 entries are in `SHA256SUMS.json`. This migration is not an RC29 release candidate, has no publisher signature, and does not change the trusted runtime. See `docs/RC29-STATIC-MIGRATION.md` for what changed and which tests actually ran.
+## Where to look
 
-**Architecture history:** `docs/FEEDBACK-ARCHITECTURE-FROZEN.md` and other frozen architecture records remain historical, not a replacement for the current source lock. Never choose an older release as an automatic rollback or downgrade; use only an explicitly approved, hash-verified candidate.
+- [QUALIFICATION.md](QUALIFICATION.md) records the run, limits, environment and reproduction procedure. [verification-summary.json](verification-summary.json) summarizes the included receipts.
+- [FIRMWARE.md](FIRMWARE.md) describes the eight profiles, software comparisons and physical test worksheet. All physical cases remain untested.
+- [DEPLOYMENT.md](DEPLOYMENT.md) is the private staging guide. [PUBLISHING.md](PUBLISHING.md) lists the outstanding release work.
+- `src/` contains the two templates, shared logo, styles and ordered scripts. `dist/` contains the exact browser files. `tests/` includes the checks, fixed expected inventory and upstream pins. `tools/` contains independent download, output, vendor and evidence checks.
+- No transaction data, test wallets, screenshots or raw browser logs are needed to reproduce the archives. Public known-answer examples are part of the application.
 
-**Historical source history, not current qualification:** Prior release notes are preserved below for reference. Names and qualification claims in the sections below refer to their own historic candidates only.
-
----
-
-# Signature Lab v0.20.12-rc26 — BLOCKED development preflight
-
-This source is not a qualified release. See `RC26-PREFLIGHT-STOP.md` and `RC26-MIGRATION-NOTES.md`. Its original historical security fixtures are retained; original RC25 versions of modified tests are under `fixtures/legacy-contracts-rc25/`.
-
-# TBW Signature Lab v0.20.12-rc24
-
-**Development UI preview; not a public release.** Based on frozen RC23; presentation-only correction of Advanced card spacing, expanded technical transaction content, and light-mode Input/Output row contrast. No functional modules changed.
-
-Build from locked source with `python build.py /new/output.html` (must not already exist). Run `python tests/rc24-layout-browser.py /new/output.html 320 390 768 1440` and `python tests/rc24-contrast-browser.py /new/output.html` with Playwright/Chromium installed. See `docs/RC24-ARCHITECTURE-FROZEN.md` and `docs/RC24-QUALIFICATION.md`.
-
-Only use a disposable wallet and no real bitcoin. A signature match cannot certify firmware safety.
+The application includes the MIT license in [LICENSE.txt](LICENSE.txt). Preserve embedded third-party notices. Complete the dependency and license review before publication.

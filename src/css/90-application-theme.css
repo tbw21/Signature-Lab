@@ -1,0 +1,372 @@
+/* RC41 coherent product theme: the awareness page's editorial language applied to the app.
+ * Loaded last so a small semantic system governs inherited component variations. */
+
+:root {
+  --app-font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --tbw-cta-ink: #10212a;
+}
+
+html[data-theme="light"], :root:not([data-theme]) {
+  --orange: #e88a00;
+  --tbw-ui-accent-ink: #9b5700;
+  --premium-bg: #f5f7f7;
+  --canvas: #f5f7f7;
+  --premium-surface: #fff;
+  --panel: #fff;
+  --premium-ink: #0c2532;
+  --premium-soft: #526875;
+  --premium-edge: #d8e1e4;
+  --premium-tint: #edf3f3;
+  --premium-note: #f9f1e5;
+  --premium-highlight: #e9f2f4;
+  --premium-subtle: #f3f6f6;
+  --premium-shadow: 0 18px 50px rgba(32, 55, 65, .055);
+  --line: #d8e1e4;
+  --muted: #526875;
+}
+
+html[data-theme="light"] {
+  background: var(--premium-bg);
+  color: var(--premium-ink);
+}
+
+html[data-theme="light"] body {
+  background:
+    radial-gradient(ellipse at 5% -12%, rgba(218, 234, 236, .7), rgba(245, 247, 247, 0) 47%),
+    var(--premium-bg);
+  color: var(--premium-ink);
+}
+
+/* Shared chrome and container rhythm */
+.page-container {
+  max-width: 1160px;
+}
+
+html[data-theme="light"] .topbar {
+  background: rgba(245, 247, 247, .96);
+  border-bottom-color: var(--premium-edge);
+}
+
+html[data-theme="light"] .brand-name,
+html[data-theme="light"] .panel-heading h2,
+html[data-theme="light"] .aux-heading h2,
+html[data-theme="light"] .guide-heading h2 {
+  color: var(--premium-ink);
+  font-weight: 780;
+  letter-spacing: -.04em;
+}
+
+html[data-theme="light"] .brand-subtitle {
+  color: var(--premium-soft);
+}
+
+#test-view .panel h3,
+#advanced-view h3,
+#session-view h3,
+#help h3 {
+  letter-spacing: -.026em;
+}
+
+.workspace {
+  padding-top: 36px;
+}
+
+/* The first app page uses the editorial hierarchy, but remains a short launch point. */
+html[data-theme="light"] .premium-landing h2 {
+  color: var(--premium-ink);
+  font-size: clamp(2.55rem, 5.4vw, 4.4rem);
+  font-weight: 780;
+  letter-spacing: -.055em;
+  line-height: 1.02;
+}
+
+html[data-theme="light"] .tbw-landing-lede {
+  max-width: 58ch;
+  color: var(--premium-soft);
+  font-size: 1.075rem;
+  line-height: 1.65;
+}
+
+html[data-theme="light"] .premium-journey {
+  gap: 15px;
+  border: 0;
+  background: transparent;
+}
+
+html[data-theme="light"] .premium-journey-step {
+  border: 1px solid var(--premium-edge);
+  border-radius: 14px;
+  background: var(--premium-surface);
+  box-shadow: none;
+}
+
+html[data-theme="light"] .premium-journey-step strong {
+  color: var(--premium-ink);
+}
+
+html[data-theme="light"] .premium-journey-step p {
+  color: var(--premium-soft);
+}
+
+html[data-theme="light"] .premium-landing-safety,
+html[data-theme="light"] .first-warning {
+  border-color: #e0c69c;
+  background: #f9f1e5;
+  color: #755027;
+}
+
+html[data-theme="light"] .premium-journey-num {
+  color: var(--tbw-ui-accent-ink);
+}
+
+html[data-theme="light"] .premium-landing-safety strong {
+  color: #664918;
+}
+
+html[data-theme="light"] .premium-landing-safety p,
+html[data-theme="light"] .scope {
+  color: var(--premium-soft);
+}
+
+/* Desktop cards acquire the same calm contrast, rather than more decoration. */
+@media (min-width: 621px) {
+  html[data-theme="light"] .panel {
+    border-color: var(--premium-edge);
+    box-shadow: var(--premium-shadow);
+  }
+}
+
+html[data-theme="light"] .panel,
+html[data-theme="light"] .concept-card,
+html[data-theme="light"] .example-dialog,
+html[data-distribution][data-theme="light"] .aux-view .aux-hero,
+html[data-theme="light"] .help-quick-card,
+html[data-theme="light"] .session-overview {
+  background-color: var(--premium-surface);
+}
+
+.sign-stage-intro h3,
+#test-view .app-heading h2,
+#test-view .instruction h3,
+#test-view .result h3 {
+  color: var(--premium-ink);
+  letter-spacing: -.04em;
+}
+
+.sign-stage-intro p,
+.intro,
+.panel-subtitle,
+.panel .muted,
+.guide-heading p {
+  line-height: 1.65;
+}
+
+/* Compare amounts and destinations as the primary task. */
+html[data-theme="light"] .amount-review dt {
+  color: var(--premium-soft);
+}
+
+html[data-theme="light"] .output-review .review-output {
+  border-color: var(--premium-edge);
+}
+
+#test-view .review-output .output-address {
+  line-height: 1.75;
+}
+
+html[data-theme="light"] .check-card,
+html[data-theme="light"] .observe {
+  border-color: #cddade;
+  background: linear-gradient(150deg, #eef4f3, #fafbfa);
+}
+
+html[data-theme="light"] #screen-check .manual-observation {
+  color: var(--premium-soft);
+}
+
+.confirmation-question {
+  line-height: 1.65;
+}
+
+/* File, paste, camera and error surfaces retain their technical content with less visual competition. */
+html[data-theme="light"] .intake,
+html[data-theme="light"] .intake .pre-sign-evidence,
+html[data-theme="light"] .metadata-assessment,
+html[data-theme="light"] .settings {
+  background: var(--premium-surface);
+}
+
+html[data-theme="light"] .intake {
+  border-color: #cbdade;
+}
+
+html[data-theme="light"] input,
+html[data-theme="light"] textarea,
+html[data-theme="light"] select {
+  border-color: #cbd5da;
+  color: var(--premium-ink);
+}
+
+html[data-theme="light"] .field-error {
+  color: #9c2d33;
+}
+
+html[data-theme="light"] .result .result-message h3,
+html[data-theme="light"] .matched-reference p {
+  letter-spacing: -.025em;
+}
+
+html[data-theme="light"] .result-limit,
+html[data-theme="light"] .recovery-hint {
+  color: #705734;
+}
+
+/* Deliberately grouped action rows instead of disconnected controls. */
+.transaction-toolbar,
+.return-actions,
+.psbt-actions,
+.result-actions,
+.result-tools > .button-group,
+.session-command-bar,
+.wallet-replacement-actions,
+.wallet-preserve-actions,
+.guided-start-row {
+  gap: 12px;
+}
+
+html[data-distribution] #test-view .result-actions #next-transaction {
+  flex-grow: 0;
+}
+
+html[data-distribution] #test-view .tbw-response-title,
+html[data-distribution] #test-view .result-actions,
+html[data-distribution] #test-view .result-tools > .button-group {
+  align-items: center;
+}
+
+html[data-distribution] #test-view .result-actions {
+  justify-content: center;
+}
+
+html[data-distribution] #test-view .result-actions > .button {
+  flex: 0 0 auto !important;
+  width: auto !important;
+}
+
+/* Advanced and session use the same editorial hierarchy, spacing and palette. */
+html[data-theme="light"] .aux-hero .eyebrow,
+html[data-theme="light"] .guide-heading .help-eyebrow,
+html[data-theme="light"] .eyebrow,
+html[data-theme="light"] .demo-label {
+  color: #486879;
+  letter-spacing: .09em;
+  font-weight: 750;
+}
+
+html[data-theme="light"] .aux-heading h2,
+html[data-theme="light"] .guide-heading h2 {
+  font-size: clamp(1.85rem, 3vw, 2.35rem);
+}
+
+html[data-theme="light"] .advanced-body,
+html[data-theme="light"] .details-body,
+html[data-theme="light"] .session-interpretation,
+html[data-theme="light"] .session-hint {
+  line-height: 1.7;
+}
+
+html[data-theme="light"] .transaction-row>summary {
+  background: var(--premium-surface);
+}
+
+html[data-theme="light"] .transaction-row .row-editor {
+  background: #f7f9f9;
+}
+
+html[data-theme="light"] .session-metric,
+html[data-theme="light"] .history-item {
+  border-color: var(--premium-edge);
+}
+
+html[data-theme="light"] .history-item .details {
+  border-top-color: var(--premium-edge);
+}
+
+/* Dense data remains comfortably readable instead of compressed. */
+html[data-theme="light"] .review-output,
+html[data-theme="light"] .metadata-assessment,
+html[data-theme="light"] .history-item,
+html[data-theme="light"] .response-source,
+html[data-theme="light"] .matched-reference {
+  background: #fbfdfc;
+}
+
+html[data-theme="light"] .guide>.details {
+  border-color: var(--premium-edge);
+}
+
+/* Mobile keeps its existing deliberate order and full-width main action. */
+@media (max-width: 620px) {
+  .workspace {
+    padding-top: 18px;
+  }
+
+  html[data-theme="light"] .premium-journey {
+    gap: 0;
+  }
+
+  html[data-theme="light"] .premium-journey-step+.premium-journey-step {
+    border-top: 1px solid var(--premium-edge);
+  }
+
+  html[data-theme="light"] .panel-heading h2 {
+    font-size: 1.5rem;
+  }
+
+  html[data-theme="light"] .premium-landing h2 {
+    font-size: clamp(2.3rem, 11vw, 2.9rem);
+  }
+
+  html[data-distribution] #test-view .result-actions {
+    align-items: stretch;
+    flex-direction: column;
+    justify-content: stretch;
+  }
+
+  html[data-distribution] #test-view .result-actions > .button {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    min-height: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme="light"] body {
+    background: var(--premium-bg);
+  }
+}
+
+@media (forced-colors: active) {
+  html[data-theme="light"] body {
+    background: Canvas;
+  }
+}
+
+/* Keep the controls next to the wallet confirmation on wide screens. */
+@media(min-width: 851px) {
+  #test-view .tbw-wallet-panel .premium-wallet-grid {
+    align-items: center !important;
+    max-width: 1060px;
+    margin-inline: auto;
+    grid-template-columns: minmax(0, 1.4fr) minmax(290px, 1fr) !important;
+  }
+  #test-view .tbw-wallet-panel .premium-wallet-continue {
+    display: flex;
+    justify-content: center;
+  }
+  #test-view .tbw-wallet-panel .premium-wallet-continue #wallet-loaded {
+    width: auto !important;
+    min-width: min(100%, 310px);
+  }
+  #test-view .tbw-wallet-panel .premium-words-card { align-self: center; }
+}

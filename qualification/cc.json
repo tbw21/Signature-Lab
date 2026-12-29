@@ -1,0 +1,95 @@
+{
+  "binding": {
+    "htmlSha256": "dcde72319de53552ad3122ca7d77c2526a1a8782702bd2738404b1682ba7708e",
+    "inputsSha256": "1476bfd93f81e470d03c7a1e3697048131e1f86ed28f970341171340068f0f46",
+    "introSha256": "0d07571d86a75a3e523ad25fa5593d64e6bdf52699148bd3375a1f710aff1722",
+    "run": "a1b43acdf2cb46449d85662f9ea08574",
+    "sourceSha256": "02f2d0cf1e2e15b9d38604109081b6805afc9f6a50ea35d14edd00ee67e476e0"
+  },
+  "complete": true,
+  "finished": "2026-12-27T17:34:39.513391+00:00",
+  "name": "cc",
+  "result": {
+    "cases": [
+      {
+        "case": "change",
+        "encoding": "Z",
+        "frames": 3,
+        "inputs": 1,
+        "locktime": 0,
+        "outputs": 2,
+        "read": true,
+        "version": 0
+      },
+      {
+        "case": "self",
+        "encoding": "Z",
+        "frames": 3,
+        "inputs": 1,
+        "locktime": 0,
+        "outputs": 1,
+        "read": true,
+        "version": 0
+      },
+      {
+        "case": "inputs",
+        "encoding": "Z",
+        "frames": 4,
+        "inputs": 2,
+        "locktime": 852864,
+        "outputs": 2,
+        "read": true,
+        "version": 0
+      },
+      {
+        "case": "change",
+        "encoding": "Z",
+        "frames": 3,
+        "inputs": 1,
+        "locktime": 0,
+        "outputs": 2,
+        "read": true,
+        "version": 2
+      },
+      {
+        "case": "self",
+        "encoding": "Z",
+        "frames": 3,
+        "inputs": 1,
+        "locktime": 0,
+        "outputs": 1,
+        "read": true,
+        "version": 2
+      },
+      {
+        "case": "inputs",
+        "encoding": "Z",
+        "frames": 4,
+        "inputs": 2,
+        "locktime": 852864,
+        "outputs": 2,
+        "read": true,
+        "version": 2
+      }
+    ],
+    "engine": {
+      "browser": "161.0.8219.4",
+      "hardware": false,
+      "htmlSHA256": "dcde72319de53552ad3122ca7d77c2526a1a8782702bd2738404b1682ba7708e",
+      "pins": {
+        "bbqr": "1b18427539a7d4e79574d30a30f92c7f18e3f94982a04f608c6483cfbe462b42",
+        "constants": "2020f93dd3f6636539794264ca6a14e9abaa814d1c73d59b1a40420207a6904f",
+        "opcodes": "963ccce6251e65e78b1b6e1e9d708912156cb8285d2667379c7500e276c2a1a7",
+        "psbt": "72b35f87e47145df86137d473a2645a02b1c5f69d187ade732aa241d93b107cd",
+        "serializations": "51bce3c5b2fdd95eae38b73c0f2ad8740484dbd673548c91bee7bab729d4cb46"
+      },
+      "sharedReader": true,
+      "signing": false
+    },
+    "summary": {
+      "complete": true,
+      "requests": 6,
+      "signaturesTested": 0
+    }
+  }
+}

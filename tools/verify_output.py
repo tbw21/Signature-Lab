@@ -14,6 +14,8 @@ def verify(html,expected=ROOT/'EXPECTED-OUTPUT.json'):
     if not marker:raise ValueError('Build identity missing')
     build=json.loads(marker.group(1))
     if build.get('version')!=record['version'] or build.get('sourceSha256')!=record['sourceSha256']:raise ValueError('Embedded build identity mismatch')
+    if build.get('status') != record.get('status') or build.get('publisherAuthenticated') is not record.get('publisherAuthenticated'):
+        raise ValueError('Embedded release status mismatch')
     return {'verified':True,'sha256':record['sha256'],'bytes':len(data),'version':record['version'],
             'publisherAuthenticated':False,'scope':'Consistency with source-package sidecar, not authenticity.'}
 def main():

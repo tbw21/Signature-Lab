@@ -1,0 +1,1 @@
+date_utc,reviewer,html_sha256,model,hardware_revision,firmware,firmware_verified,browser,os,scenario,psbt_version,request_sha256,request_route,expected_prompts,observed_prompts,screen_result,return_route,signature_result,file_review,private_evidence_reference,temporary_state_closed,reviewer_disposition
