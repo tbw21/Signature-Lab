@@ -1,0 +1,640 @@
+{
+  "status": "consistent-session-evidence",
+  "recordedChecks": 21,
+  "retained": 21,
+  "missing": 0,
+  "replayed": 20,
+  "entries": [
+    {
+      "index": 1,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 7,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 2,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "36a54ae58fda683d8e3920159e5328b1a5259fa30581300703d651c9cf493357",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 7,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 2,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "3620968ca00efaa513c5e8a9d5a4b0990eb91f97a75f750dc40b443654b153e2",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 13,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 4,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "677be15deef8cb1350c3db24d1309904789e440c278732a6e824958f49a9bd8d",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 13,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 4,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "4b57793767ca8e7ac56803ecd8f9750aae7aed20850d1f1b3d6d87501388bd5b",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 41,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 13,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "7393e1e79856984686e3058cfaeef805be59f4677c42cf0bb22d36beb12c7400",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 4,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 1,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "96216acfaf42f027a0fbca432684b539c9ac0785876bb0c3c81b15ad700e4c21",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 10,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 3,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "e8845a867043c88f5214d755268996f46e530b7265f9ea3ad9b19fade12264ca",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "status": "retained-incomplete-not-cryptographically-replayed"
+    },
+    {
+      "index": 9,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 10,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 3,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "838f0b822b8d76e9af424f5d1bf75f274f1e05bde51f99289e01d624dfdd88c9",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 14,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 4,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "fdab5c04981e486ded28a76bdb2c16f9cf01f4efbb0bd28496de3657a50c3602",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 35,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 11,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "dbc2da2d1275db9ae365428e0ee848dd9b85ee08839def49737c43f0cd67d64a",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 4,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 1,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "af9c333562e1bb3f213a9014bc0f470fcb58a3ad89b628adab10c4b65589a5c4",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 13,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 61,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 20,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "34cbd76b66b66dc8000f96b6bdd3bcd1db64314ab4be92b95e907192a45f6d34",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 14,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 4,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "7995b0d3a33c2e4e0570c887949898a76f6107744921c76510b5fbcd425c9c8c",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 19,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 6,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "e069c5c980fb07357ba69aeba0db345513fb7fda04761bc510100497fd495c1d",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 16,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 11,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 3,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "5d01110e5299440013e12d31bf2d2e961c21589b4b9f6456ab2c93938eb307d5",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 8,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 2,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "142d9ca1e80133ae62e369bd4785361ac33e44a5e0bc554a5d8946cc659c41f3",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 61,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 20,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "e73d850a6b653a2951ce63793575072794f7f09a69978d61af71c83b813ed4ec",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 19,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 47,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 15,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "24919c9c7b698b129af4873e00a34430938034edcc507c858a93f872fdafbefa",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 5,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 1,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "f37f335b889979503074dbf95e648e949ddabdfa964fb08a21951a921a277dd0",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "status": "replayed",
+      "finding": {
+        "metadataReplay": {
+          "policy": "psbt-envelope-v3",
+          "status": "expected",
+          "fieldOrderChanged": 0,
+          "fieldsVerified": 61,
+          "overallStatus": "match",
+          "result": "reproduced-from-public-bytes"
+        },
+        "status": "consistent-public-evidence",
+        "signaturesVerified": 20,
+        "result": "match",
+        "signingPolicy": "compatible",
+        "artifactSha256": "1c921314d4397d5a62562491316863f9364b817ca7ca47ebc3aac0172ac6d2b1",
+        "build": {
+          "version": "0.20.12-rc36",
+          "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+          "publisherAuthenticated": false,
+          "status": "development-ui-preview-unqualified"
+        },
+        "notEstablished": [
+          "publisher/reference authenticity",
+          "secret-key-derived nonce reproduction",
+          "hardware origin",
+          "firmware safety"
+        ]
+      }
+    }
+  ],
+  "notEstablished": [
+    "complete history beyond supplied bundle",
+    "all requested physical operations",
+    "publisher/reference authenticity",
+    "hardware origin",
+    "firmware safety"
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "schema": "tbw-session-history-v1",
+  "tool": "The Bitcoin Way Signature Lab",
+  "build": {
+    "version": "0.20.12-rc36",
+    "sourceSha256": "921ca8ad12b42765cce24956134d7f40676e13b79ec59a54a7564127b54d4649",
+    "publisherAuthenticated": false,
+    "status": "development-ui-preview-unqualified"
+  },
+  "walletSession": "1e360005-df95-4ccf-9f1f-4e0a05af359a",
+  "summary": {
+    "checked": 20,
+    "matched": 20,
+    "review": 0,
+    "differed": 0,
+    "suggested": 20,
+    "countPolicy": "distinct-transaction-worst-observed-v2"
+  },
+  "scenarioCoverage": [
+    {
+      "id": "small",
+      "label": "Small payment",
+      "checked": 3
+    },
+    {
+      "id": "medium",
+      "label": "Medium payment",
+      "checked": 3
+    },
+    {
+      "id": "large",
+      "label": "Large payment",
+      "checked": 4
+    },
+    {
+      "id": "consolidation",
+      "label": "Wallet consolidation",
+      "checked": 3
+    },
+    {
+      "id": "batch",
+      "label": "Multiple recipients",
+      "checked": 3
+    },
+    {
+      "id": "boundary",
+      "label": "Boundary case",
+      "checked": 4
+    }
+  ],
+  "recordedReviewFindings": 0,
+  "recordedIncompleteChecks": 1,
+  "events": [
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:14:49.726Z",
+      "test": 1,
+      "scenario": "small",
+      "completed": true,
+      "result": "match",
+      "transactionId": "c1fcb6ef6cdd77ceb094cad9da6014d8101466dbbf101b003f20df79fae753ac",
+      "artifactSha256": "36a54ae58fda683d8e3920159e5328b1a5259fa30581300703d651c9cf493357",
+      "signaturesVerified": 2,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 1,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:18:15.280Z",
+      "test": 2,
+      "scenario": "large",
+      "completed": true,
+      "result": "match",
+      "transactionId": "3e624e91e43b15aea1978953bc33ead9c297341cb24bb37d5c0345c7a397b27e",
+      "artifactSha256": "3620968ca00efaa513c5e8a9d5a4b0990eb91f97a75f750dc40b443654b153e2",
+      "signaturesVerified": 2,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 2,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:19:35.653Z",
+      "test": 3,
+      "scenario": "batch",
+      "completed": true,
+      "result": "match",
+      "transactionId": "a30738c922ab172836d24768e21bee794319cb736e6a670ad7d4eb4cfcb50d2e",
+      "artifactSha256": "677be15deef8cb1350c3db24d1309904789e440c278732a6e824958f49a9bd8d",
+      "signaturesVerified": 4,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 3,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:22:25.393Z",
+      "test": 4,
+      "scenario": "medium",
+      "completed": true,
+      "result": "match",
+      "transactionId": "c9bebe9f894178716c45c84a321849b18d026ee53b8ce08086bd0a1824122c28",
+      "artifactSha256": "4b57793767ca8e7ac56803ecd8f9750aae7aed20850d1f1b3d6d87501388bd5b",
+      "signaturesVerified": 4,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 4,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:23:27.721Z",
+      "test": 5,
+      "scenario": "consolidation",
+      "completed": true,
+      "result": "match",
+      "transactionId": "1cd93d1ddea91b1d6ec6c880ee9d3a1213c867720ea7eb7d0d6e6b73642c428f",
+      "artifactSha256": "7393e1e79856984686e3058cfaeef805be59f4677c42cf0bb22d36beb12c7400",
+      "signaturesVerified": 13,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 5,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:24:31.084Z",
+      "test": 6,
+      "scenario": "boundary",
+      "completed": true,
+      "result": "match",
+      "transactionId": "2b850b70d2c8ddb740e79cdbfc7ce789bb12efe046105286bc01024ed53c6c96",
+      "artifactSha256": "96216acfaf42f027a0fbca432684b539c9ac0785876bb0c3c81b15ad700e4c21",
+      "signaturesVerified": 1,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 6,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:29:22.547Z",
+      "test": 7,
+      "scenario": "batch",
+      "completed": true,
+      "result": "match",
+      "transactionId": "3275962c08a3d12c711d67aa6050b2ef82b73c37774257fe5c5f4c0a9dc417a8",
+      "artifactSha256": "e8845a867043c88f5214d755268996f46e530b7265f9ea3ad9b19fade12264ca",
+      "signaturesVerified": 3,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 7,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:30:19.609Z",
+      "test": 8,
+      "scenario": "large",
+      "completed": false,
+      "result": "incomplete",
+      "transactionId": null,
+      "artifactSha256": null,
+      "signaturesVerified": 0,
+      "metadataStatus": null,
+      "matchedAlgorithms": [],
+      "policy": "compatible",
+      "error": "Returned PSBT contains missing or trailing maps. No complete-file result can be accepted.",
+      "index": 8,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:31:24.313Z",
+      "test": 8,
+      "scenario": "large",
+      "completed": true,
+      "result": "match",
+      "transactionId": "7cc3ab75e6ebfcb5c693f225c819d7d595048c0ef15652b6560f40225f9154e4",
+      "artifactSha256": "838f0b822b8d76e9af424f5d1bf75f274f1e05bde51f99289e01d624dfdd88c9",
+      "signaturesVerified": 3,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 9,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:32:09.030Z",
+      "test": 9,
+      "scenario": "small",
+      "completed": true,
+      "result": "match",
+      "transactionId": "7a4be9ca84d0b7a4508d778226ee6753501c6486a7bf1087e8d3a9a2b045b903",
+      "artifactSha256": "fdab5c04981e486ded28a76bdb2c16f9cf01f4efbb0bd28496de3657a50c3602",
+      "signaturesVerified": 4,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 10,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:33:18.045Z",
+      "test": 10,
+      "scenario": "consolidation",
+      "completed": true,
+      "result": "match",
+      "transactionId": "28cdca8e78605affb2c6fa581c3b23768778d760aa5a7e3e7ab96180a0587284",
+      "artifactSha256": "dbc2da2d1275db9ae365428e0ee848dd9b85ee08839def49737c43f0cd67d64a",
+      "signaturesVerified": 11,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 11,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:35:00.317Z",
+      "test": 11,
+      "scenario": "medium",
+      "completed": true,
+      "result": "match",
+      "transactionId": "873e632c6a9df5fc7447eefce8431daa5f4c952778f412b8f2cb943873e60fa0",
+      "artifactSha256": "af9c333562e1bb3f213a9014bc0f470fcb58a3ad89b628adab10c4b65589a5c4",
+      "signaturesVerified": 1,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 12,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:36:36.461Z",
+      "test": 12,
+      "scenario": "boundary",
+      "completed": true,
+      "result": "match",
+      "transactionId": "29b20401d15da5501821ded80b01bc1b37abf1dd2a83524252ba6c399c119193",
+      "artifactSha256": "34cbd76b66b66dc8000f96b6bdd3bcd1db64314ab4be92b95e907192a45f6d34",
+      "signaturesVerified": 20,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 13,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:37:20.783Z",
+      "test": 13,
+      "scenario": "small",
+      "completed": true,
+      "result": "match",
+      "transactionId": "e576caa11ee94349cc81b76c3d32abba74c306a8f03ea75ed34d0a59ac9a21b4",
+      "artifactSha256": "7995b0d3a33c2e4e0570c887949898a76f6107744921c76510b5fbcd425c9c8c",
+      "signaturesVerified": 4,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 14,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:37:59.342Z",
+      "test": 14,
+      "scenario": "batch",
+      "completed": true,
+      "result": "match",
+      "transactionId": "f92d3084c7d45dfc69f97e02b985d097217904d74ca1f8cc01d34f01677b1c35",
+      "artifactSha256": "e069c5c980fb07357ba69aeba0db345513fb7fda04761bc510100497fd495c1d",
+      "signaturesVerified": 6,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 15,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:38:43.693Z",
+      "test": 15,
+      "scenario": "medium",
+      "completed": true,
+      "result": "match",
+      "transactionId": "6af37249de7effe5e411739bdf9854f04963c669a12384f0d2b60d59c6f537df",
+      "artifactSha256": "5d01110e5299440013e12d31bf2d2e961c21589b4b9f6456ab2c93938eb307d5",
+      "signaturesVerified": 3,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 16,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:39:36.943Z",
+      "test": 16,
+      "scenario": "large",
+      "completed": true,
+      "result": "match",
+      "transactionId": "873a33ae78b76543bc01b3c8256c93b31dde79cc5ed039e3027ddda43c78c7bd",
+      "artifactSha256": "142d9ca1e80133ae62e369bd4785361ac33e44a5e0bc554a5d8946cc659c41f3",
+      "signaturesVerified": 2,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core",
+        "plain"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 17,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:41:14.222Z",
+      "test": 17,
+      "scenario": "boundary",
+      "completed": true,
+      "result": "match",
+      "transactionId": "f6b5ec7059fa94c7508edb1b2cef6c75aa1675c432764073263c1c3626a9f502",
+      "artifactSha256": "e73d850a6b653a2951ce63793575072794f7f09a69978d61af71c83b813ed4ec",
+      "signaturesVerified": 20,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 18,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:42:30.554Z",
+      "test": 18,
+      "scenario": "consolidation",
+      "completed": true,
+      "result": "match",
+      "transactionId": "5d9bbfdb865387d6ca00c37480a8daeef79cbc893df2a3a7b5f0abbcc214a127",
+      "artifactSha256": "24919c9c7b698b129af4873e00a34430938034edcc507c858a93f872fdafbefa",
+      "signaturesVerified": 15,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 19,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:43:20.757Z",
+      "test": 19,
+      "scenario": "large",
+      "completed": true,
+      "result": "match",
+      "transactionId": "fe8d2d284b614a297483eaf228b24a8776d235ad9dc0bc26d544af9cb2439d46",
+      "artifactSha256": "f37f335b889979503074dbf95e648e949ddabdfa964fb08a21951a921a277dd0",
+      "signaturesVerified": 1,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core",
+        "plain"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 20,
+      "sessionId": null,
+      "caseNumber": null
+    },
+    {
+      "type": "check",
+      "createdAt": "2026-12-29T19:44:26.428Z",
+      "test": 20,
+      "scenario": "boundary",
+      "completed": true,
+      "result": "match",
+      "transactionId": "029a42aab13075b1480691df2d90fc51b275ed75301fe0f1a0ce6b4211b303fc",
+      "artifactSha256": "1c921314d4397d5a62562491316863f9364b817ca7ca47ebc3aac0172ac6d2b1",
+      "signaturesVerified": 20,
+      "metadataStatus": "expected",
+      "matchedAlgorithms": [
+        "grind-embit",
+        "grind-core"
+      ],
+      "policy": "compatible",
+      "error": null,
+      "index": 21,
+      "sessionId": null,
+      "caseNumber": null
+    }
+  ],
+  "guidedSession": null,
+  "deviceOrigin": "not-attested",
+  "firmwareInspected": false,
+  "scope": "Recorded response summaries, not an archive of every original response. Camera attempt summaries appear only when evidence retention was enabled. Save each current result before advancing for public replay evidence. A matching session does not certify firmware."
+}
