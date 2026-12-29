@@ -77,6 +77,10 @@ python3 tools/verify_output.py dist/Signature-Lab-RC43.1.html
 
 Test records and the steps to reproduce them are in [QUALIFICATION.md](https://github.com/tbw21/Signature-Lab/blob/main/QUALIFICATION.md). Use a dedicated environment without real wallet secrets.
 
+## Device test reports
+
+Results from physical signers are in [device-reports](https://github.com/tbw21/Signature-Lab/tree/main/device-reports).
+
 ## Limitations
 
 A match confirms a supported reference result for one transaction. It cannot rule out every way of hiding information. A malicious signer can behave honestly during a test and leak later, or trigger only for particular amounts, wallets or transactions. Choosing between several accepted reference methods could itself carry information. This tool does not audit firmware, seed generation, supply chains or the browser running it.
